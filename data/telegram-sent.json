@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-11-29T09:59:08.459Z",
+  "updatedAt": "2026-11-29T18:38:51.134Z",
   "entries": [
+    {
+      "id": "u_f00eeb35",
+      "sentAt": "2026-11-29T18:38:51.134Z",
+      "title": "b12847: models : add MiniCPM5 MoE support (#32644)"
+    },
+    {
+      "id": "u_5cdca552",
+      "sentAt": "2026-11-29T18:38:51.134Z",
+      "title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
+    },
+    {
+      "id": "u_37b448ab",
+      "sentAt": "2026-11-29T18:38:51.134Z",
+      "title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
+    },
+    {
+      "id": "u_d6eb1cd6",
+      "sentAt": "2026-11-29T18:38:51.134Z",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\""
+    },
+    {
+      "id": "u_a8ebd212",
+      "sentAt": "2026-11-29T18:38:51.134Z",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\""
+    },
     {
       "id": "u_88f950a0",
       "sentAt": "2026-11-29T09:59:08.459Z",
@@ -4975,31 +5000,6 @@
       "id": "u_307263ff",
       "sentAt": "2026-10-05T00:33:24.620Z",
       "title": "b11401"
-    },
-    {
-      "id": "u_d94ea362",
-      "sentAt": "2026-10-05T00:33:24.620Z",
-      "title": "v0.40.0"
-    },
-    {
-      "id": "u_4abd058f",
-      "sentAt": "2026-10-05T00:33:24.620Z",
-      "title": "Trump announces members of ‘Super Intelligence Force’ to coordinate AI policy - NBC News"
-    },
-    {
-      "id": "u_caa5c79",
-      "sentAt": "2026-10-05T00:33:24.620Z",
-      "title": "Trump launches Super Intelligence Force with Jay Clayton as AI czar"
-    },
-    {
-      "id": "u_f40a5c29",
-      "sentAt": "2026-10-04T21:01:48.822Z",
-      "title": "President Trump launches ‘Super Intelligence Force’ after calls for AI slowdown - Benton Institute for Broadband & Society"
-    },
-    {
-      "id": "u_3af7fd3e",
-      "sentAt": "2026-10-04T21:01:48.822Z",
-      "title": "Trump launches ‘Super Intelligence Force’ after calls for AI slowdown - washingtonpost.com"
     }
   ]
 }
