@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-11-30T01:51:16.871Z",
+  "updatedAt": "2026-11-30T11:15:52.242Z",
   "entries": [
+    {
+      "id": "u_b20d2ee9",
+      "sentAt": "2026-11-30T11:15:52.242Z",
+      "title": "Martin Casado: AI Agents Aren't Ready for Production"
+    },
+    {
+      "id": "u_b20c4b1e",
+      "sentAt": "2026-11-30T11:15:52.242Z",
+      "title": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill."
+    },
+    {
+      "id": "u_965b32a5",
+      "sentAt": "2026-11-30T11:15:52.242Z",
+      "title": "Meet America's newest, most frustrating middleman"
+    },
+    {
+      "id": "u_fb86c1f4",
+      "sentAt": "2026-11-30T11:15:52.242Z",
+      "title": "Riverlane joins the quantum unicorn club with $140M in funding at a $1.2B valuation"
+    },
+    {
+      "id": "u_3025beb5",
+      "sentAt": "2026-11-30T11:15:52.242Z",
+      "title": "AI agents are finding deception technology hard to resist - CSO Online"
+    },
     {
       "id": "u_dc899a19",
       "sentAt": "2026-11-30T01:51:16.871Z",
@@ -4975,31 +5000,6 @@
       "id": "u_7eab776d",
       "sentAt": "2026-10-05T19:08:26.632Z",
       "title": "How to use Local Models to monitor your screen. Open Source, No Install and Completely Free!!"
-    },
-    {
-      "id": "u_8c5c290b",
-      "sentAt": "2026-10-05T19:08:26.632Z",
-      "title": "Reka AI's omni-model Rho-1 handles text, images, video, and robot control in a single model"
-    },
-    {
-      "id": "u_8ed7c5a5",
-      "sentAt": "2026-10-05T19:08:26.632Z",
-      "title": "Namibia launches National Artificial Intelligence Institute to enhance local AI capabilities - Tech Review Africa"
-    },
-    {
-      "id": "u_386f3030",
-      "sentAt": "2026-10-05T19:08:26.632Z",
-      "title": "OpenAI will watermark ChatGPT text in the EU but makes it optional for API users worldwide"
-    },
-    {
-      "id": "u_3f128f53",
-      "sentAt": "2026-10-05T08:37:37.799Z",
-      "title": "Trump announces Super Intelligence Force to coordinate US AI policy - Qazinform"
-    },
-    {
-      "id": "u_d3cee411",
-      "sentAt": "2026-10-05T08:37:37.799Z",
-      "title": "The Story of Qwen: Alibaba’s AI Models From 7B to 2.4T"
     }
   ]
 }
