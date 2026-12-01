@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-01T01:26:09.335Z",
+  "updatedAt": "2026-12-01T18:51:52.709Z",
   "entries": [
+    {
+      "id": "u_4a4c61b4",
+      "sentAt": "2026-12-01T18:51:52.709Z",
+      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
+    },
+    {
+      "id": "u_5acf2e7c",
+      "sentAt": "2026-12-01T18:51:52.709Z",
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours - The Guardian"
+    },
+    {
+      "id": "u_c641cb4a",
+      "sentAt": "2026-12-01T18:51:52.709Z",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+    },
+    {
+      "id": "u_d5e77d93",
+      "sentAt": "2026-12-01T18:51:52.709Z",
+      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models"
+    },
+    {
+      "id": "u_1df48a4c",
+      "sentAt": "2026-12-01T18:51:52.709Z",
+      "title": "Quoting Josh Dunsterville"
+    },
     {
       "id": "u_5d35247a",
       "sentAt": "2026-12-01T01:26:09.335Z",
@@ -4975,31 +5000,6 @@
       "id": "u_e66f453c",
       "sentAt": "2026-10-06T08:43:43.531Z",
       "title": "Mistral CEO says new AI model beats Chinese ones in some areas - reuters.com"
-    },
-    {
-      "id": "u_f401fb42",
-      "sentAt": "2026-10-06T08:43:43.531Z",
-      "title": "System 1 (Jev) Models: Faster and Cheaper Proxy to Frontier Models — With a Working Router"
-    },
-    {
-      "id": "u_c4c4d6c0",
-      "sentAt": "2026-10-06T08:43:43.531Z",
-      "title": "The Number That Matters in Cloudflare’s Clef System-One Model Isn’t 38.8 ms — Jev and Laya compared"
-    },
-    {
-      "id": "u_7b776888",
-      "sentAt": "2026-10-06T08:43:43.531Z",
-      "title": "What Constrained Decoding Does That Prompting Never Can"
-    },
-    {
-      "id": "u_6ffa30a2",
-      "sentAt": "2026-10-06T01:12:17.494Z",
-      "title": "Reflection AI debuts open-source Beam model with 501B parameters"
-    },
-    {
-      "id": "u_d9d3710d",
-      "sentAt": "2026-10-06T01:12:17.494Z",
-      "title": "AI agent hardware startup Ghost, led by its 19-year-old-founder, raises $11M"
     }
   ]
 }
