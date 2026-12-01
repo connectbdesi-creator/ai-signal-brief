@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-11-30T11:15:52.242Z",
+  "updatedAt": "2026-12-01T01:26:09.335Z",
   "entries": [
+    {
+      "id": "u_5d35247a",
+      "sentAt": "2026-12-01T01:26:09.335Z",
+      "title": "Anthropic delays the training of its latest AI model over safety concerns - PBS"
+    },
+    {
+      "id": "u_aa966a68",
+      "sentAt": "2026-12-01T01:26:09.335Z",
+      "title": "b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387)"
+    },
+    {
+      "id": "u_9327d5ff",
+      "sentAt": "2026-12-01T01:26:09.335Z",
+      "title": "Exclusive: New FBI program targets AI cyberattacks"
+    },
+    {
+      "id": "u_5ddcecd6",
+      "sentAt": "2026-12-01T01:26:09.335Z",
+      "title": "Toward sample-efficient agentic post-training"
+    },
+    {
+      "id": "u_362b702a",
+      "sentAt": "2026-12-01T01:26:09.335Z",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents"
+    },
     {
       "id": "u_b20d2ee9",
       "sentAt": "2026-11-30T11:15:52.242Z",
@@ -4975,31 +5000,6 @@
       "id": "u_d9d3710d",
       "sentAt": "2026-10-06T01:12:17.494Z",
       "title": "AI agent hardware startup Ghost, led by its 19-year-old-founder, raises $11M"
-    },
-    {
-      "id": "u_7b7b36df",
-      "sentAt": "2026-10-06T01:12:17.494Z",
-      "title": "AI Agents Expand Cyber Liability, Putting Corporate Safeguards in Focus - PYMNTS.com"
-    },
-    {
-      "id": "u_5e4db496",
-      "sentAt": "2026-10-06T01:12:17.494Z",
-      "title": "Quoting Felix Rieseberg"
-    },
-    {
-      "id": "u_30cd55eb",
-      "sentAt": "2026-10-06T01:12:17.494Z",
-      "title": "Introducing GLM 5.3 on Amazon Bedrock"
-    },
-    {
-      "id": "u_4c115c05",
-      "sentAt": "2026-10-05T19:08:26.632Z",
-      "title": "Instinct brings its AI agent to group chats, even for friends without an account"
-    },
-    {
-      "id": "u_7eab776d",
-      "sentAt": "2026-10-05T19:08:26.632Z",
-      "title": "How to use Local Models to monitor your screen. Open Source, No Install and Completely Free!!"
     }
   ]
 }
