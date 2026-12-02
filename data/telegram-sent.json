@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-01T18:51:52.709Z",
+  "updatedAt": "2026-12-02T15:59:13.336Z",
   "entries": [
+    {
+      "id": "u_84b83eb0",
+      "sentAt": "2026-12-02T15:59:13.336Z",
+      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon"
+    },
+    {
+      "id": "u_71964de2",
+      "sentAt": "2026-12-02T15:59:13.336Z",
+      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon"
+    },
+    {
+      "id": "u_312288a7",
+      "sentAt": "2026-12-02T15:59:13.336Z",
+      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic"
+    },
+    {
+      "id": "u_49485e97",
+      "sentAt": "2026-12-02T15:59:13.336Z",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers"
+    },
+    {
+      "id": "u_49fcb298",
+      "sentAt": "2026-12-02T15:59:13.336Z",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers"
+    },
     {
       "id": "u_4a4c61b4",
       "sentAt": "2026-12-01T18:51:52.709Z",
@@ -4975,31 +5000,6 @@
       "id": "u_e1469033",
       "sentAt": "2026-10-06T16:34:13.529Z",
       "title": "Insurers brace for millions in claims as AI agents spin out of control"
-    },
-    {
-      "id": "u_18434f0a",
-      "sentAt": "2026-10-06T16:34:13.529Z",
-      "title": "Insurers brace for millions in claims as AI agents spin out of control"
-    },
-    {
-      "id": "u_b9ac9ecb",
-      "sentAt": "2026-10-06T16:34:13.529Z",
-      "title": "Anthropic is giving startups a free year of Claude Team and $1,000 in credits"
-    },
-    {
-      "id": "u_166181ab",
-      "sentAt": "2026-10-06T16:34:13.529Z",
-      "title": "China's DeepSeek, peers launch 16 AI models in month despite Anthropic warning - Nikkei Asia"
-    },
-    {
-      "id": "u_2310265",
-      "sentAt": "2026-10-06T08:43:43.531Z",
-      "title": "Reflection Beam: 501B Open-Weight Model, Benchmarks"
-    },
-    {
-      "id": "u_e66f453c",
-      "sentAt": "2026-10-06T08:43:43.531Z",
-      "title": "Mistral CEO says new AI model beats Chinese ones in some areas - reuters.com"
     }
   ]
 }
