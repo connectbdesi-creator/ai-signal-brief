@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-02T15:59:13.336Z",
+  "updatedAt": "2026-12-03T18:00:46.878Z",
   "entries": [
+    {
+      "id": "u_d3a4bac4",
+      "sentAt": "2026-12-03T18:00:46.878Z",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers"
+    },
+    {
+      "id": "u_b80f3842",
+      "sentAt": "2026-12-03T18:00:46.878Z",
+      "title": "langchain-openai==1.8.6"
+    },
+    {
+      "id": "u_d3c44e0b",
+      "sentAt": "2026-12-03T18:00:46.878Z",
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud"
+    },
+    {
+      "id": "u_764a1e",
+      "sentAt": "2026-12-03T18:00:46.878Z",
+      "title": "langchain-core==1.9.0"
+    },
+    {
+      "id": "u_c03d0bbe",
+      "sentAt": "2026-12-03T18:00:46.878Z",
+      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model"
+    },
     {
       "id": "u_84b83eb0",
       "sentAt": "2026-12-02T15:59:13.336Z",
@@ -4975,31 +5000,6 @@
       "id": "u_566aecab",
       "sentAt": "2026-10-06T22:29:23.141Z",
       "title": "b11456"
-    },
-    {
-      "id": "u_878bac94",
-      "sentAt": "2026-10-06T22:29:23.141Z",
-      "title": "Transforming the data path: Dell’s new releases move enterprises closer to the agentic data center"
-    },
-    {
-      "id": "u_2a737137",
-      "sentAt": "2026-10-06T22:29:23.141Z",
-      "title": "b11455"
-    },
-    {
-      "id": "u_980dcedd",
-      "sentAt": "2026-10-06T22:29:23.141Z",
-      "title": "b11457: cuda : add BF16 support for XIELU (#29955)"
-    },
-    {
-      "id": "u_c5471a1c",
-      "sentAt": "2026-10-06T16:34:13.529Z",
-      "title": "BattleBots builders turn to AI simulation to win fights before entering the box"
-    },
-    {
-      "id": "u_e1469033",
-      "sentAt": "2026-10-06T16:34:13.529Z",
-      "title": "Insurers brace for millions in claims as AI agents spin out of control"
     }
   ]
 }
