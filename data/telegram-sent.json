@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-03T18:00:46.878Z",
+  "updatedAt": "2026-12-04T10:09:10.042Z",
   "entries": [
+    {
+      "id": "u_d7e30bad",
+      "sentAt": "2026-12-04T10:09:10.042Z",
+      "title": "Forma: Blender Rewritten in Rust for AI Agents"
+    },
+    {
+      "id": "u_a0f3df5b",
+      "sentAt": "2026-12-04T10:09:10.042Z",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off"
+    },
+    {
+      "id": "u_39f55ac1",
+      "sentAt": "2026-12-04T10:09:10.042Z",
+      "title": "b12978: opencl: split backend implementation by operation (#29354)"
+    },
+    {
+      "id": "u_86bb2cc6",
+      "sentAt": "2026-12-04T10:09:10.042Z",
+      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling"
+    },
+    {
+      "id": "u_48012c3",
+      "sentAt": "2026-12-04T10:09:10.042Z",
+      "title": "b12977"
+    },
     {
       "id": "u_d3a4bac4",
       "sentAt": "2026-12-03T18:00:46.878Z",
@@ -4975,31 +5000,6 @@
       "id": "u_aaf1cba7",
       "sentAt": "2026-10-07T05:01:26.623Z",
       "title": "Medical Image Alignment Assessment as a Test of Generalist Visual Reasoning in Frontier Multimodal Models"
-    },
-    {
-      "id": "u_8c82de86",
-      "sentAt": "2026-10-07T05:01:26.623Z",
-      "title": "BoT-Feedback: Grounding Multimodal Reasoning in Biomechanical Evidence for Explainable Human Action Feedback"
-    },
-    {
-      "id": "u_158cd74",
-      "sentAt": "2026-10-07T05:01:26.623Z",
-      "title": "Visual-Invariance-Augmented Feature Optimal Alignment for Transferable Adversarial Attacks against Closed-Source MLLMs"
-    },
-    {
-      "id": "u_9f3a542b",
-      "sentAt": "2026-10-07T05:01:26.623Z",
-      "title": "Source-Learned Reliance for Selective Test-Time Adaptation of Multimodal Time Series"
-    },
-    {
-      "id": "u_212f9ff4",
-      "sentAt": "2026-10-06T22:29:23.141Z",
-      "title": "llm-mistral 0.16"
-    },
-    {
-      "id": "u_566aecab",
-      "sentAt": "2026-10-06T22:29:23.141Z",
-      "title": "b11456"
     }
   ]
 }
