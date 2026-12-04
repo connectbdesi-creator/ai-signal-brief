@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-04T10:09:10.042Z",
+  "updatedAt": "2026-12-04T20:29:46.287Z",
   "entries": [
+    {
+      "id": "u_cde36d43",
+      "sentAt": "2026-12-04T20:29:46.287Z",
+      "title": "b12994"
+    },
+    {
+      "id": "u_7264bbf4",
+      "sentAt": "2026-12-04T20:29:46.287Z",
+      "title": "November sponsors-only newsletter"
+    },
+    {
+      "id": "u_ad1c2a55",
+      "sentAt": "2026-12-04T20:29:46.287Z",
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015"
+    },
+    {
+      "id": "u_75064ac",
+      "sentAt": "2026-12-04T20:29:46.287Z",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models"
+    },
+    {
+      "id": "u_90b307a5",
+      "sentAt": "2026-12-04T20:29:46.287Z",
+      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan"
+    },
     {
       "id": "u_d7e30bad",
       "sentAt": "2026-12-04T10:09:10.042Z",
@@ -4975,31 +5000,6 @@
       "id": "u_84a379ed",
       "sentAt": "2026-10-07T12:56:18.169Z",
       "title": "Grok Bot 'Personal CFO' Posted Bank Balances to Slack"
-    },
-    {
-      "id": "u_580c10d7",
-      "sentAt": "2026-10-07T12:56:18.169Z",
-      "title": "Claude for Google Workspace: Docs, Sheets and Slides"
-    },
-    {
-      "id": "u_c88e9282",
-      "sentAt": "2026-10-07T12:56:18.169Z",
-      "title": "ChatGPT rated \"unacceptable risk\" for teens after parental alerts failed during suicide conversations"
-    },
-    {
-      "id": "u_9765bcae",
-      "sentAt": "2026-10-07T12:56:18.169Z",
-      "title": "ChatGPT rated \"unacceptable risk\" for teens after parental alerts failed during suicide conversations"
-    },
-    {
-      "id": "u_465cd794",
-      "sentAt": "2026-10-07T05:01:26.623Z",
-      "title": "Calibrated Answers About Randomized Trials From a 4-Billion-Parameter Open Model: A Registered Test and a License-Clean Release"
-    },
-    {
-      "id": "u_aaf1cba7",
-      "sentAt": "2026-10-07T05:01:26.623Z",
-      "title": "Medical Image Alignment Assessment as a Test of Generalist Visual Reasoning in Frontier Multimodal Models"
     }
   ]
 }
