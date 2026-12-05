@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-05T03:27:02.698Z",
+  "updatedAt": "2026-12-05T13:03:24.699Z",
   "entries": [
+    {
+      "id": "u_94221db2",
+      "sentAt": "2026-12-05T13:03:24.699Z",
+      "title": "12 Python Libraries You Need to Try by Year End"
+    },
+    {
+      "id": "u_4d89f333",
+      "sentAt": "2026-12-05T13:03:24.699Z",
+      "title": "b13006"
+    },
+    {
+      "id": "u_5cdd6594",
+      "sentAt": "2026-12-05T13:03:24.699Z",
+      "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help"
+    },
+    {
+      "id": "u_e4081273",
+      "sentAt": "2026-12-05T13:03:24.699Z",
+      "title": "Fantastic ML Discoveries and Where to Find Them"
+    },
+    {
+      "id": "u_4412425f",
+      "sentAt": "2026-12-05T13:03:24.699Z",
+      "title": "b13004"
+    },
     {
       "id": "u_cd0b1c26",
       "sentAt": "2026-12-05T03:27:02.698Z",
@@ -4975,31 +5000,6 @@
       "id": "u_9f50992c",
       "sentAt": "2026-10-08T00:03:57.335Z",
       "title": "University of Delaware launches ‘human-centered’ AI institute to help physical therapists treat patients - WHYY"
-    },
-    {
-      "id": "u_fb2fde7a",
-      "sentAt": "2026-10-08T00:03:57.335Z",
-      "title": "A Whole Bunch Of Math: Jaw-Dropping AI Model Gains This Week"
-    },
-    {
-      "id": "u_c9f0e4cd",
-      "sentAt": "2026-10-08T00:03:57.335Z",
-      "title": "Introducing Claude Haiku 5.5"
-    },
-    {
-      "id": "u_28b6b312",
-      "sentAt": "2026-10-08T00:03:57.335Z",
-      "title": "Introducing Claude Haiku 5.5"
-    },
-    {
-      "id": "u_7a0e2af7",
-      "sentAt": "2026-10-07T19:47:51.303Z",
-      "title": "Browser-in-browser attacks use fake Meta Muse Ad lure to steal credentials"
-    },
-    {
-      "id": "u_b8359d3a",
-      "sentAt": "2026-10-07T19:47:51.303Z",
-      "title": "ChatGPT’s ‘Intelligent UI’ update fills its responses with pictures, charts, and buttons"
     }
   ]
 }
