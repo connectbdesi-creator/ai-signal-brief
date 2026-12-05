@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-05T13:03:24.699Z",
+  "updatedAt": "2026-12-05T21:47:05.369Z",
   "entries": [
+    {
+      "id": "u_6c278ec4",
+      "sentAt": "2026-12-05T21:47:05.369Z",
+      "title": "v1.114.0-dev.2"
+    },
+    {
+      "id": "u_18c8e2bf",
+      "sentAt": "2026-12-05T21:47:05.369Z",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+    },
+    {
+      "id": "u_3a2b7bba",
+      "sentAt": "2026-12-05T21:47:05.369Z",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+    },
+    {
+      "id": "u_48a40d42",
+      "sentAt": "2026-12-05T21:47:05.369Z",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
+    },
+    {
+      "id": "u_270b947e",
+      "sentAt": "2026-12-05T21:47:05.369Z",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+    },
     {
       "id": "u_94221db2",
       "sentAt": "2026-12-05T13:03:24.699Z",
@@ -4975,31 +5000,6 @@
       "id": "u_c88a340e",
       "sentAt": "2026-10-08T08:34:18.784Z",
       "title": "v1.102.4"
-    },
-    {
-      "id": "u_df285c28",
-      "sentAt": "2026-10-08T08:34:18.784Z",
-      "title": "v1.101.6"
-    },
-    {
-      "id": "u_c9c9de28",
-      "sentAt": "2026-10-08T08:34:18.784Z",
-      "title": "[AINews] Claude Haiku 5.5 — better than GPT-6 Luna at the same pricing"
-    },
-    {
-      "id": "u_ecd1257e",
-      "sentAt": "2026-10-08T08:34:18.784Z",
-      "title": "v1.106.0-dev.2"
-    },
-    {
-      "id": "u_a44c20c2",
-      "sentAt": "2026-10-08T00:03:57.335Z",
-      "title": "v1.105.0-rc.2"
-    },
-    {
-      "id": "u_9f50992c",
-      "sentAt": "2026-10-08T00:03:57.335Z",
-      "title": "University of Delaware launches ‘human-centered’ AI institute to help physical therapists treat patients - WHYY"
     }
   ]
 }
