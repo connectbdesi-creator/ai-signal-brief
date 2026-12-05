@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-04T20:29:46.287Z",
+  "updatedAt": "2026-12-05T03:27:02.698Z",
   "entries": [
+    {
+      "id": "u_cd0b1c26",
+      "sentAt": "2026-12-05T03:27:02.698Z",
+      "title": "v1.113.0-rc.2"
+    },
+    {
+      "id": "u_69f1217b",
+      "sentAt": "2026-12-05T03:27:02.698Z",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B"
+    },
+    {
+      "id": "u_46e911ed",
+      "sentAt": "2026-12-05T03:27:02.698Z",
+      "title": "F5 to acquire AI agent security specialist Zenity for $700M"
+    },
+    {
+      "id": "u_cd4877b0",
+      "sentAt": "2026-12-05T03:27:02.698Z",
+      "title": "1.108.25 (LTS)"
+    },
+    {
+      "id": "u_e7e2c380",
+      "sentAt": "2026-12-05T03:27:02.698Z",
+      "title": "v1.112.2"
+    },
     {
       "id": "u_cde36d43",
       "sentAt": "2026-12-04T20:29:46.287Z",
@@ -4975,31 +5000,6 @@
       "id": "u_b8359d3a",
       "sentAt": "2026-10-07T19:47:51.303Z",
       "title": "ChatGPT’s ‘Intelligent UI’ update fills its responses with pictures, charts, and buttons"
-    },
-    {
-      "id": "u_7f678ec3",
-      "sentAt": "2026-10-07T19:47:51.303Z",
-      "title": "ChatGPT with GPT-6 ditches mostly text output for interactive UI with charts, buttons, and mini apps"
-    },
-    {
-      "id": "u_20c47783",
-      "sentAt": "2026-10-07T19:47:51.303Z",
-      "title": "ChatGPT with GPT-6 ditches mostly text output for interactive UI with charts, buttons, and mini apps"
-    },
-    {
-      "id": "u_6db7c111",
-      "sentAt": "2026-10-07T19:47:51.303Z",
-      "title": "Introducing Claude Haiku 5.5 on AWS"
-    },
-    {
-      "id": "u_ef5d691d",
-      "sentAt": "2026-10-07T12:56:18.169Z",
-      "title": "Personal Agent Protocol: What Meta and Sierra Announced"
-    },
-    {
-      "id": "u_84a379ed",
-      "sentAt": "2026-10-07T12:56:18.169Z",
-      "title": "Grok Bot 'Personal CFO' Posted Bank Balances to Slack"
     }
   ]
 }
