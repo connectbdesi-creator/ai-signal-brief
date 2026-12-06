@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-06T12:59:30.133Z",
+  "updatedAt": "2026-12-06T21:39:37.539Z",
   "entries": [
+    {
+      "id": "u_a7cca460",
+      "sentAt": "2026-12-06T21:39:37.539Z",
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)"
+    },
+    {
+      "id": "u_ef4b6b09",
+      "sentAt": "2026-12-06T21:39:37.539Z",
+      "title": "Governance, not models, will be the AI moat as agents scale: Snowflake CEO - Business Standard"
+    },
+    {
+      "id": "u_d962aa1e",
+      "sentAt": "2026-12-06T21:39:37.539Z",
+      "title": "YouTube is demonetizing AI music"
+    },
+    {
+      "id": "u_f0d0bc4e",
+      "sentAt": "2026-12-06T21:39:37.539Z",
+      "title": "King Abdulaziz University Launches First International Conference on Law and Artificial Intelligence - وكالة الأنباء السعودية"
+    },
+    {
+      "id": "u_9ca3f33c",
+      "sentAt": "2026-12-06T21:39:37.539Z",
+      "title": "Indian agentic AI firms gain users, chase sustainable revenue models - Business Standard"
+    },
     {
       "id": "u_1d7ce1ce",
       "sentAt": "2026-12-06T12:59:30.133Z",
@@ -4975,31 +5000,6 @@
       "id": "u_c04f78c2",
       "sentAt": "2026-10-09T05:15:04.439Z",
       "title": "Agent-Controlled Forgetting for Tool-Using Agents: Reversible Context Curation in Practice"
-    },
-    {
-      "id": "u_8fa92b39",
-      "sentAt": "2026-10-09T05:15:04.439Z",
-      "title": "The Harness as the Only Mutable Surface: Compliance-Bounded Self-Evolution of LLM Agents in Credit Pipelines, with a Measured Admission Gate"
-    },
-    {
-      "id": "u_d5d4818",
-      "sentAt": "2026-10-09T05:15:04.439Z",
-      "title": "Speaking the Navigator's Language: Trajectory-Grounded Instruction Translation for Frozen Aerial VLN Agents"
-    },
-    {
-      "id": "u_6e85faff",
-      "sentAt": "2026-10-09T05:15:04.439Z",
-      "title": "Plan-and-Patch: Diffusion Language Models for Agentic Planning"
-    },
-    {
-      "id": "u_376e8bdf",
-      "sentAt": "2026-10-08T23:05:08.510Z",
-      "title": "Anthropic to users: be nice to Claude AI — new policy bars ‘abusive or cruel behavior’ to tech - New York Post"
-    },
-    {
-      "id": "u_e23d86f5",
-      "sentAt": "2026-10-08T23:05:08.510Z",
-      "title": "Moonworks Lunara: Modeling Artistic Intelligence [R]"
     }
   ]
 }
