@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-06T03:03:30.899Z",
+  "updatedAt": "2026-12-06T12:59:30.133Z",
   "entries": [
+    {
+      "id": "u_1d7ce1ce",
+      "sentAt": "2026-12-06T12:59:30.133Z",
+      "title": "Ukraine's intelligence agents rescue soldiers on the front: 'We almost always know where Russian bombs will fall' - Le Monde.fr"
+    },
+    {
+      "id": "u_ff0ecdd9",
+      "sentAt": "2026-12-06T12:59:30.133Z",
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+    },
+    {
+      "id": "u_1091beb9",
+      "sentAt": "2026-12-06T12:59:30.133Z",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
+    },
+    {
+      "id": "u_736b3c5f",
+      "sentAt": "2026-12-06T12:59:30.133Z",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web"
+    },
+    {
+      "id": "u_a2df8f34",
+      "sentAt": "2026-12-06T12:59:30.133Z",
+      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy"
+    },
     {
       "id": "u_4af1cceb",
       "sentAt": "2026-12-06T03:03:30.899Z",
@@ -4975,31 +5000,6 @@
       "id": "u_e23d86f5",
       "sentAt": "2026-10-08T23:05:08.510Z",
       "title": "Moonworks Lunara: Modeling Artistic Intelligence [R]"
-    },
-    {
-      "id": "u_4f4d2f9",
-      "sentAt": "2026-10-08T23:05:08.510Z",
-      "title": "Anthropic launches free AI security scans for open-source projects"
-    },
-    {
-      "id": "u_5b86ce8d",
-      "sentAt": "2026-10-08T23:05:08.510Z",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
-    },
-    {
-      "id": "u_19865a6a",
-      "sentAt": "2026-10-08T23:05:08.510Z",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents"
-    },
-    {
-      "id": "u_63e8f5d0",
-      "sentAt": "2026-10-08T17:16:30.862Z",
-      "title": "Anthropic bans ‘abusive or cruel behavior’ towards Claude"
-    },
-    {
-      "id": "u_625c82a0",
-      "sentAt": "2026-10-08T17:16:30.862Z",
-      "title": "JetBrains Releases Mellum2.1: A 12B MoE Open Model for Coding Agents"
     }
   ]
 }
