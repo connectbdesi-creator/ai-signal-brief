@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-05T21:47:05.369Z",
+  "updatedAt": "2026-12-06T03:03:30.899Z",
   "entries": [
+    {
+      "id": "u_4af1cceb",
+      "sentAt": "2026-12-06T03:03:30.899Z",
+      "title": "datasette-llm 0.2a0"
+    },
+    {
+      "id": "u_1463f853",
+      "sentAt": "2026-12-06T03:03:30.899Z",
+      "title": "b13023"
+    },
+    {
+      "id": "u_3fb945f3",
+      "sentAt": "2026-12-06T03:03:30.899Z",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+    },
+    {
+      "id": "u_703eeb2",
+      "sentAt": "2026-12-06T03:03:30.899Z",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
+    },
+    {
+      "id": "u_730e93eb",
+      "sentAt": "2026-12-06T03:03:30.899Z",
+      "title": "b13019"
+    },
     {
       "id": "u_6c278ec4",
       "sentAt": "2026-12-05T21:47:05.369Z",
@@ -4975,31 +5000,6 @@
       "id": "u_625c82a0",
       "sentAt": "2026-10-08T17:16:30.862Z",
       "title": "JetBrains Releases Mellum2.1: A 12B MoE Open Model for Coding Agents"
-    },
-    {
-      "id": "u_4dcc97dc",
-      "sentAt": "2026-10-08T17:16:30.862Z",
-      "title": "langchain-openai==1.7.0"
-    },
-    {
-      "id": "u_aa6faf71",
-      "sentAt": "2026-10-08T17:16:30.862Z",
-      "title": "Natura’s $99 smart ring puts AI agents on your finger"
-    },
-    {
-      "id": "u_8686155a",
-      "sentAt": "2026-10-08T17:16:30.862Z",
-      "title": "Goodfire says its new ‘inside-out’ monitors catch rogue AI agents at a fraction of the cost"
-    },
-    {
-      "id": "u_e64302f6",
-      "sentAt": "2026-10-08T08:34:18.784Z",
-      "title": "Building a safer path to autonomous industrial AI"
-    },
-    {
-      "id": "u_c88a340e",
-      "sentAt": "2026-10-08T08:34:18.784Z",
-      "title": "v1.102.4"
     }
   ]
 }
