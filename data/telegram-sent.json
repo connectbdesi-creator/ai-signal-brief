@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-07T03:05:52.182Z",
+  "updatedAt": "2026-12-07T14:51:24.523Z",
   "entries": [
+    {
+      "id": "u_cefc6db1",
+      "sentAt": "2026-12-07T14:51:24.523Z",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU"
+    },
+    {
+      "id": "u_d3b26902",
+      "sentAt": "2026-12-07T14:51:24.523Z",
+      "title": "Cohere Transcribe 2: The 2B Open Speech Model, Explained"
+    },
+    {
+      "id": "u_2a596a5d",
+      "sentAt": "2026-12-07T14:51:24.523Z",
+      "title": "Cohere updates its open-source transcription model, launches a nano version"
+    },
+    {
+      "id": "u_706afc0",
+      "sentAt": "2026-12-07T14:51:24.523Z",
+      "title": "The Fastest Path To AI Compute Runs Through Stranded Power"
+    },
+    {
+      "id": "u_b21f7d14",
+      "sentAt": "2026-12-07T14:51:24.523Z",
+      "title": "To run large AI models locally, look to the mini-desktop - Computerworld"
+    },
     {
       "id": "u_bedf7070",
       "sentAt": "2026-12-07T03:05:52.182Z",
@@ -4975,31 +5000,6 @@
       "id": "u_65ab1e8b",
       "sentAt": "2026-10-09T19:20:06.950Z",
       "title": "b11535"
-    },
-    {
-      "id": "u_c0a46d70",
-      "sentAt": "2026-10-09T19:20:06.950Z",
-      "title": "Anthropic's Claude can now orchestrate up to 1,000 AI agents in parallel through dynamic workflows"
-    },
-    {
-      "id": "u_964f2177",
-      "sentAt": "2026-10-09T19:20:06.950Z",
-      "title": "Anthropic's Claude can now orchestrate up to 1,000 AI agents in parallel through dynamic workflows"
-    },
-    {
-      "id": "u_24f2ebcc",
-      "sentAt": "2026-10-09T19:20:06.950Z",
-      "title": "Anthropic AI model submits false tip on unsolved Philly murder, police say - NBC10 Philadelphia"
-    },
-    {
-      "id": "u_49d9146b",
-      "sentAt": "2026-10-09T12:49:18.638Z",
-      "title": "Cue by Manus: What It Is, Invite Code and Price"
-    },
-    {
-      "id": "u_390440a6",
-      "sentAt": "2026-10-09T12:49:18.638Z",
-      "title": "Best Multi-Agent Platforms, Ranked With Receipts"
     }
   ]
 }
