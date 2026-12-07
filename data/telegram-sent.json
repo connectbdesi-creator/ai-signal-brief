@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-06T21:39:37.539Z",
+  "updatedAt": "2026-12-07T03:05:52.182Z",
   "entries": [
+    {
+      "id": "u_bedf7070",
+      "sentAt": "2026-12-07T03:05:52.182Z",
+      "title": "OpenAI to launch 1st pop-up store to promote AI assistant Dots - Yonhap News Agency"
+    },
+    {
+      "id": "u_2a6397be",
+      "sentAt": "2026-12-07T03:05:52.182Z",
+      "title": "langchain-core==1.9.2"
+    },
+    {
+      "id": "u_2401805c",
+      "sentAt": "2026-12-07T03:05:52.182Z",
+      "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions"
+    },
+    {
+      "id": "u_f975222f",
+      "sentAt": "2026-12-07T03:05:52.182Z",
+      "title": "b13040"
+    },
+    {
+      "id": "u_fab3bd0f",
+      "sentAt": "2026-12-07T03:05:52.182Z",
+      "title": "b13037"
+    },
     {
       "id": "u_a7cca460",
       "sentAt": "2026-12-06T21:39:37.539Z",
@@ -4975,31 +5000,6 @@
       "id": "u_390440a6",
       "sentAt": "2026-10-09T12:49:18.638Z",
       "title": "Best Multi-Agent Platforms, Ranked With Receipts"
-    },
-    {
-      "id": "u_1789759",
-      "sentAt": "2026-10-09T12:49:18.638Z",
-      "title": "Did Claude Discover ART? The Enzyme Dispute, Explained"
-    },
-    {
-      "id": "u_acc7de8d",
-      "sentAt": "2026-10-09T12:49:18.638Z",
-      "title": "China AI developers publish safety tests for just 3.6% of model releases, report finds - Reuters"
-    },
-    {
-      "id": "u_427c8dbb",
-      "sentAt": "2026-10-09T12:49:18.638Z",
-      "title": "Your Data Platform Is Not Your AI Security Strategy"
-    },
-    {
-      "id": "u_dc69a6b1",
-      "sentAt": "2026-10-09T05:15:04.439Z",
-      "title": "Synthesis Through Simulation: Generating Coherent Enterprise Data via Scalable Agent-System Interaction"
-    },
-    {
-      "id": "u_c04f78c2",
-      "sentAt": "2026-10-09T05:15:04.439Z",
-      "title": "Agent-Controlled Forgetting for Tool-Using Agents: Reversible Context Curation in Practice"
     }
   ]
 }
