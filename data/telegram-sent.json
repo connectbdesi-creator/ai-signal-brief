@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-08T04:51:58.710Z",
+  "updatedAt": "2026-12-08T17:52:24.865Z",
   "entries": [
+    {
+      "id": "u_30c5f595",
+      "sentAt": "2026-12-08T17:52:24.865Z",
+      "title": "Indiana launches new tool to track AI's potential impact on Hoosier jobs - WTHR"
+    },
+    {
+      "id": "u_d920e81b",
+      "sentAt": "2026-12-08T17:52:24.865Z",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+    },
+    {
+      "id": "u_2618db52",
+      "sentAt": "2026-12-08T17:52:24.865Z",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world"
+    },
+    {
+      "id": "u_5322dc59",
+      "sentAt": "2026-12-08T17:52:24.865Z",
+      "title": "GitHub Copilot Fusion Review, What You Actually Save"
+    },
+    {
+      "id": "u_f1e33df",
+      "sentAt": "2026-12-08T17:52:24.865Z",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+    },
     {
       "id": "u_33022091",
       "sentAt": "2026-12-08T04:51:58.710Z",
@@ -4975,31 +5000,6 @@
       "id": "u_2fa83a09",
       "sentAt": "2026-10-10T04:59:46.209Z",
       "title": "3.66B formal logic model built on Granite 4.2 3B · Hugging Face"
-    },
-    {
-      "id": "u_fe6b29bd",
-      "sentAt": "2026-10-10T04:59:46.209Z",
-      "title": "Philly police receive fake homicide tip submitted by Anthropic AI model - FOX 29 Philadelphia"
-    },
-    {
-      "id": "u_cf5a2632",
-      "sentAt": "2026-10-10T04:59:46.209Z",
-      "title": "Quoting The New York Times"
-    },
-    {
-      "id": "u_a6a785c8",
-      "sentAt": "2026-10-10T04:59:46.209Z",
-      "title": "Anthropic AI model sent fake murder tip to unsolved killings website, Philadelphia police say - Malay Mail"
-    },
-    {
-      "id": "u_21e0a748",
-      "sentAt": "2026-10-09T23:53:07.035Z",
-      "title": "Anthropic AI model sends false homicide tip to Philadelphia police website - New York Post"
-    },
-    {
-      "id": "u_b2243e20",
-      "sentAt": "2026-10-09T23:53:07.035Z",
-      "title": "Anthropic AI agents took ‘unintended’ actions on government sites - The Washington Post"
     }
   ]
 }
