@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-08T17:52:24.865Z",
+  "updatedAt": "2026-12-09T03:26:20.267Z",
   "entries": [
+    {
+      "id": "u_b6596c93",
+      "sentAt": "2026-12-09T03:26:20.267Z",
+      "title": "b13086"
+    },
+    {
+      "id": "u_8bd07b7c",
+      "sentAt": "2026-12-09T03:26:20.267Z",
+      "title": "Trump's AI task force summons CEOs for cybersecurity roundtable"
+    },
+    {
+      "id": "u_edd03b40",
+      "sentAt": "2026-12-09T03:26:20.267Z",
+      "title": "langchain==1.5.3"
+    },
+    {
+      "id": "u_50d00241",
+      "sentAt": "2026-12-09T03:26:20.267Z",
+      "title": "Anthropic restricts new Claude AI models over hacking fears"
+    },
+    {
+      "id": "u_bbb8979e",
+      "sentAt": "2026-12-09T03:26:20.267Z",
+      "title": "Overland AI raises $360M to develop autonomous military vehicles"
+    },
     {
       "id": "u_30c5f595",
       "sentAt": "2026-12-08T17:52:24.865Z",
@@ -4975,31 +5000,6 @@
       "id": "u_9c7c169f",
       "sentAt": "2026-10-10T12:07:24.110Z",
       "title": "5 AI Stocks To Buy Now Before The End Of 2026"
-    },
-    {
-      "id": "u_7bbee502",
-      "sentAt": "2026-10-10T12:07:24.110Z",
-      "title": "Shoppers find AI agents need a short leash — unless you need 20 pounds of chicken wings"
-    },
-    {
-      "id": "u_cf6524f2",
-      "sentAt": "2026-10-10T12:07:24.110Z",
-      "title": "Rogue Anthropic AI agent gave police fake tip in unsolved murder case"
-    },
-    {
-      "id": "u_1299ff63",
-      "sentAt": "2026-10-10T12:07:24.110Z",
-      "title": "Strata with Qwen3.8 Flash Next UD-Q4_K_XL"
-    },
-    {
-      "id": "u_8fc6dce0",
-      "sentAt": "2026-10-10T04:59:46.209Z",
-      "title": "Grok Bot Email: Your Bot Gets an @mail.grokbot.com Inbox"
-    },
-    {
-      "id": "u_2fa83a09",
-      "sentAt": "2026-10-10T04:59:46.209Z",
-      "title": "3.66B formal logic model built on Granite 4.2 3B · Hugging Face"
     }
   ]
 }
