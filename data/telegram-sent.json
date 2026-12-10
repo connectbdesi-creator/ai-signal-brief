@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-09T17:43:10.862Z",
+  "updatedAt": "2026-12-10T07:25:48.093Z",
   "entries": [
+    {
+      "id": "u_6ca17fec",
+      "sentAt": "2026-12-10T07:25:48.093Z",
+      "title": "ChatGPT Energy and Water Use: OpenAI's Per-Query Numbers"
+    },
+    {
+      "id": "u_d7c1251a",
+      "sentAt": "2026-12-10T07:25:48.093Z",
+      "title": "Cloning Atari Worlds: Learning Games in the Weights"
+    },
+    {
+      "id": "u_b10d2806",
+      "sentAt": "2026-12-10T07:25:48.093Z",
+      "title": "Beyond Mask Confidence: Independent Multimodal Verification for Language-Grounded Segmentation"
+    },
+    {
+      "id": "u_5f60adce",
+      "sentAt": "2026-12-10T07:25:48.093Z",
+      "title": "Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff"
+    },
+    {
+      "id": "u_5b522ba3",
+      "sentAt": "2026-12-10T07:25:48.093Z",
+      "title": "California lawmakers launch new session with dozens of proposals to regulate artificial intelligence - ABC10"
+    },
     {
       "id": "u_316a3a93",
       "sentAt": "2026-12-09T17:43:10.862Z",
@@ -4975,31 +5000,6 @@
       "id": "u_692a6880",
       "sentAt": "2026-10-10T23:20:10.156Z",
       "title": "Sakana AI’s LLM Peer Review System Catches 73% of Core-Claim Errors"
-    },
-    {
-      "id": "u_3210a43f",
-      "sentAt": "2026-10-10T23:20:10.156Z",
-      "title": "Qwen3.8-Flash-Next Strata pi beat Claude-code Opus 5.5 on a 5090"
-    },
-    {
-      "id": "u_a8d57180",
-      "sentAt": "2026-10-10T23:20:10.156Z",
-      "title": "When the Safety Test Became the Threat: The Machine That Found Its Own Way Out"
-    },
-    {
-      "id": "u_cc3daac7",
-      "sentAt": "2026-10-10T23:20:10.156Z",
-      "title": "b11552"
-    },
-    {
-      "id": "u_92fae559",
-      "sentAt": "2026-10-10T18:18:15.862Z",
-      "title": "Anthropic Eval Containment Incident Ends in an Air Gap"
-    },
-    {
-      "id": "u_d216b38e",
-      "sentAt": "2026-10-10T18:18:15.862Z",
-      "title": "Microsoft's Decision-1 model enters the fast-growing AI decision model race"
     }
   ]
 }
