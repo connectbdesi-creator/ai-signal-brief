@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-10T07:25:48.093Z",
+  "updatedAt": "2026-12-11T01:15:25.913Z",
   "entries": [
+    {
+      "id": "u_2fb05145",
+      "sentAt": "2026-12-11T01:15:25.913Z",
+      "title": "Anthropic's Model 7 Crosses Its Automated R&D Threshold"
+    },
+    {
+      "id": "u_65ab5be2",
+      "sentAt": "2026-12-11T01:15:25.913Z",
+      "title": "v1.114.0-rc.2"
+    },
+    {
+      "id": "u_b8decaf6",
+      "sentAt": "2026-12-11T01:15:25.913Z",
+      "title": "v1.113.2"
+    },
+    {
+      "id": "u_9988ac0e",
+      "sentAt": "2026-12-11T01:15:25.913Z",
+      "title": "The AI Industry Is Measuring The Wrong Thing"
+    },
+    {
+      "id": "u_efaa6066",
+      "sentAt": "2026-12-11T01:15:25.913Z",
+      "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist"
+    },
     {
       "id": "u_6ca17fec",
       "sentAt": "2026-12-10T07:25:48.093Z",
@@ -4975,31 +5000,6 @@
       "id": "u_4e5f4f23",
       "sentAt": "2026-10-11T04:48:09.415Z",
       "title": "Anthropic Claude AI model sends fake homicide tip to Philadelphia police - FOX 5 New York"
-    },
-    {
-      "id": "u_45a29a7a",
-      "sentAt": "2026-10-11T04:48:09.415Z",
-      "title": "Python 3.15.0 added to actions/python-versions"
-    },
-    {
-      "id": "u_ed1c47a6",
-      "sentAt": "2026-10-11T04:48:09.415Z",
-      "title": "Anthropic Believes So Heartily In AI Consciousness That They Are Banning Humans From Being Cruel Toward AI Claude"
-    },
-    {
-      "id": "u_48247f4b",
-      "sentAt": "2026-10-11T04:48:09.415Z",
-      "title": "Philadelphia police receive false homicide tip from Anthropic AI model - The Hill"
-    },
-    {
-      "id": "u_cdb38eb6",
-      "sentAt": "2026-10-10T23:20:10.156Z",
-      "title": "How to make gemma 4 works with SWEBench?"
-    },
-    {
-      "id": "u_692a6880",
-      "sentAt": "2026-10-10T23:20:10.156Z",
-      "title": "Sakana AI’s LLM Peer Review System Catches 73% of Core-Claim Errors"
     }
   ]
 }
