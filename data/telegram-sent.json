@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-11T01:15:25.913Z",
+  "updatedAt": "2026-12-11T17:48:09.948Z",
   "entries": [
+    {
+      "id": "u_98b74dbf",
+      "sentAt": "2026-12-11T17:48:09.948Z",
+      "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load"
+    },
+    {
+      "id": "u_30442d1",
+      "sentAt": "2026-12-11T17:48:09.948Z",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)"
+    },
+    {
+      "id": "u_38a504c7",
+      "sentAt": "2026-12-11T17:48:09.948Z",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview) - Amazon Web Services (AWS)"
+    },
+    {
+      "id": "u_f29c82c7",
+      "sentAt": "2026-12-11T17:48:09.948Z",
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle"
+    },
+    {
+      "id": "u_a35005c8",
+      "sentAt": "2026-12-11T17:48:09.948Z",
+      "title": "langchain-mistralai==1.2.1"
+    },
     {
       "id": "u_2fb05145",
       "sentAt": "2026-12-11T01:15:25.913Z",
@@ -4975,31 +5000,6 @@
       "id": "u_5401baf",
       "sentAt": "2026-10-11T12:21:09.646Z",
       "title": "AI systems are fully capable of carrying out nightmare attacks against infrastructure and nobody's ready"
-    },
-    {
-      "id": "u_123df1e6",
-      "sentAt": "2026-10-11T12:21:09.646Z",
-      "title": "Anthropic AI Agent Sent Fake Murder Tip to US Police, Prompting Safety Concerns - Modern Ghana"
-    },
-    {
-      "id": "u_e9789bb6",
-      "sentAt": "2026-10-11T12:21:09.646Z",
-      "title": "Learning to use local AI is exciting, overwhelming, and frustrating"
-    },
-    {
-      "id": "u_739ff980",
-      "sentAt": "2026-10-11T12:21:09.646Z",
-      "title": "v1.104.3"
-    },
-    {
-      "id": "u_2dccfbe2",
-      "sentAt": "2026-10-11T04:48:09.415Z",
-      "title": "Anthropic AI agent files false murder tip with Philadelphia police after two months undetected - DongA Science"
-    },
-    {
-      "id": "u_4e5f4f23",
-      "sentAt": "2026-10-11T04:48:09.415Z",
-      "title": "Anthropic Claude AI model sends fake homicide tip to Philadelphia police - FOX 5 New York"
     }
   ]
 }
