@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-11T17:48:09.948Z",
+  "updatedAt": "2026-12-12T09:15:04.105Z",
   "entries": [
+    {
+      "id": "u_3d73150e",
+      "sentAt": "2026-12-12T09:15:04.105Z",
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - ET CIO"
+    },
+    {
+      "id": "u_b11291f8",
+      "sentAt": "2026-12-12T09:15:04.105Z",
+      "title": "v1.113.3"
+    },
+    {
+      "id": "u_cbc12e1",
+      "sentAt": "2026-12-12T09:15:04.105Z",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode"
+    },
+    {
+      "id": "u_f74c2902",
+      "sentAt": "2026-12-12T09:15:04.105Z",
+      "title": "v1.112.5"
+    },
+    {
+      "id": "u_323275f3",
+      "sentAt": "2026-12-12T09:15:04.105Z",
+      "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements"
+    },
     {
       "id": "u_98b74dbf",
       "sentAt": "2026-12-11T17:48:09.948Z",
@@ -4975,31 +5000,6 @@
       "id": "u_751b3a3a",
       "sentAt": "2026-10-11T18:41:53.018Z",
       "title": "AI agent teams waste massive tokens for barely measurable quality gains, research finds"
-    },
-    {
-      "id": "u_cbf635ab",
-      "sentAt": "2026-10-11T18:41:53.018Z",
-      "title": "b11557: rpc : turn GGML_RPC_DEBUG into a verbosity level and add logs (#29544)"
-    },
-    {
-      "id": "u_1c205b03",
-      "sentAt": "2026-10-11T18:41:53.018Z",
-      "title": "As the artificial intelligence (AI) agent market grows rapidly, the positions of commerce platforms - 매일경제"
-    },
-    {
-      "id": "u_ccb9540d",
-      "sentAt": "2026-10-11T18:41:53.018Z",
-      "title": "These execs think voice AI hasn’t reached its ChatGPT moment yet"
-    },
-    {
-      "id": "u_176e3a13",
-      "sentAt": "2026-10-11T12:21:09.646Z",
-      "title": "Agentic Systems: A Practitioner's Guide to 6 Advanced Architectural Patterns"
-    },
-    {
-      "id": "u_5401baf",
-      "sentAt": "2026-10-11T12:21:09.646Z",
-      "title": "AI systems are fully capable of carrying out nightmare attacks against infrastructure and nobody's ready"
     }
   ]
 }
