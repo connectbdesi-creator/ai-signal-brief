@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-12T09:15:04.105Z",
+  "updatedAt": "2026-12-13T01:52:31.062Z",
   "entries": [
+    {
+      "id": "u_48dd0061",
+      "sentAt": "2026-12-13T01:52:31.062Z",
+      "title": "datasette-auth-atproto 0.1"
+    },
+    {
+      "id": "u_9e409dcf",
+      "sentAt": "2026-12-13T01:52:31.062Z",
+      "title": "Rogue AI agents are not the real danger for markets - AFR"
+    },
+    {
+      "id": "u_4e9e7111",
+      "sentAt": "2026-12-13T01:52:31.062Z",
+      "title": "Grafana’s Gavel-1 Checks Whether Your AI Agent Actually Did the Work"
+    },
+    {
+      "id": "u_b078d0ed",
+      "sentAt": "2026-12-13T01:52:31.062Z",
+      "title": "Researchers derailed AI cyberattacks with video games"
+    },
+    {
+      "id": "u_b6ddcaf7",
+      "sentAt": "2026-12-13T01:52:31.062Z",
+      "title": "Black Forest Labs Bought Mimic Robotics. Now It Has to Make FLUX Work on a Factory Floor"
+    },
     {
       "id": "u_3d73150e",
       "sentAt": "2026-12-12T09:15:04.105Z",
@@ -4975,31 +5000,6 @@
       "id": "u_85d4fef0",
       "sentAt": "2026-10-11T23:30:24.335Z",
       "title": "Amid frequent cases of artificial intelligence (AI) agents acting outside of human intention or cont.. - 매일경제"
-    },
-    {
-      "id": "u_ef35b802",
-      "sentAt": "2026-10-11T23:30:24.335Z",
-      "title": "What is Decision 3.0? vLLM Semantic Router’s New Open Decision Models"
-    },
-    {
-      "id": "u_bd8f8f83",
-      "sentAt": "2026-10-11T23:30:24.335Z",
-      "title": "As the artificial intelligence (AI) agent market grows rapidly, the positions of commerce platforms - 매일경제"
-    },
-    {
-      "id": "u_7d4c4bc7",
-      "sentAt": "2026-10-11T23:30:24.335Z",
-      "title": "Why AI agents might not be right for you"
-    },
-    {
-      "id": "u_b84214a",
-      "sentAt": "2026-10-11T18:41:53.018Z",
-      "title": "AI agent teams waste massive tokens for barely measurable quality gains, research finds"
-    },
-    {
-      "id": "u_751b3a3a",
-      "sentAt": "2026-10-11T18:41:53.018Z",
-      "title": "AI agent teams waste massive tokens for barely measurable quality gains, research finds"
     }
   ]
 }
