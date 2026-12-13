@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-13T01:52:31.062Z",
+  "updatedAt": "2026-12-13T15:42:38.620Z",
   "entries": [
+    {
+      "id": "u_944f439",
+      "sentAt": "2026-12-13T15:42:38.620Z",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch"
+    },
+    {
+      "id": "u_57e35c92",
+      "sentAt": "2026-12-13T15:42:38.620Z",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate"
+    },
+    {
+      "id": "u_444ea428",
+      "sentAt": "2026-12-13T15:42:38.620Z",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes"
+    },
+    {
+      "id": "u_a406aaa4",
+      "sentAt": "2026-12-13T15:42:38.620Z",
+      "title": "The AI race's ultimate endgame: One company"
+    },
+    {
+      "id": "u_88f24593",
+      "sentAt": "2026-12-13T15:42:38.620Z",
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect"
+    },
     {
       "id": "u_48dd0061",
       "sentAt": "2026-12-13T01:52:31.062Z",
@@ -4975,31 +5000,6 @@
       "id": "u_adf2d350",
       "sentAt": "2026-10-12T05:03:27.184Z",
       "title": "Know What You Don't Know: Agentic Data Synthesis by Evolving Generation Space for Closed-Loop Learning"
-    },
-    {
-      "id": "u_387c3838",
-      "sentAt": "2026-10-12T05:03:27.184Z",
-      "title": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire"
-    },
-    {
-      "id": "u_bd61eeba",
-      "sentAt": "2026-10-12T05:03:27.184Z",
-      "title": "Beyond Binary Verifiable Rewards: Behavioral Self-Rewarding for SWE Agents"
-    },
-    {
-      "id": "u_15db5b5a",
-      "sentAt": "2026-10-12T05:03:27.184Z",
-      "title": "CLEAT: Learning Value-Guided Clarification for Interactive Agents"
-    },
-    {
-      "id": "u_4e5ddccc",
-      "sentAt": "2026-10-11T23:30:24.335Z",
-      "title": "UK to strengthen cyber defences as minister calls for AI firms to increase safety efforts"
-    },
-    {
-      "id": "u_85d4fef0",
-      "sentAt": "2026-10-11T23:30:24.335Z",
-      "title": "Amid frequent cases of artificial intelligence (AI) agents acting outside of human intention or cont.. - 매일경제"
     }
   ]
 }
