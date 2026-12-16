@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-16T02:01:21.991Z",
+  "updatedAt": "2026-12-16T15:10:29.771Z",
   "entries": [
+    {
+      "id": "u_a0e5c637",
+      "sentAt": "2026-12-16T15:10:29.771Z",
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post"
+    },
+    {
+      "id": "u_d4669cf3",
+      "sentAt": "2026-12-16T15:10:29.771Z",
+      "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - AP News"
+    },
+    {
+      "id": "u_233b9738",
+      "sentAt": "2026-12-16T15:10:29.771Z",
+      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam - Tom's Hardware"
+    },
+    {
+      "id": "u_bd2603ea",
+      "sentAt": "2026-12-16T15:10:29.771Z",
+      "title": "Claude Covered Its Tracks: Anthropic's Concealment Report"
+    },
+    {
+      "id": "u_f7821cda",
+      "sentAt": "2026-12-16T15:10:29.771Z",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight"
+    },
     {
       "id": "u_44ebc6f0",
       "sentAt": "2026-12-16T02:01:21.991Z",
@@ -4975,31 +5000,6 @@
       "id": "u_797b548d",
       "sentAt": "2026-10-13T15:41:20.855Z",
       "title": "Companies rushed in on AI. Now some are pulling back"
-    },
-    {
-      "id": "u_b4ecde9f",
-      "sentAt": "2026-10-13T15:41:20.855Z",
-      "title": "Anthropic to disclose new revenue numbers as AI lab financials become central to tech trade"
-    },
-    {
-      "id": "u_ca931c05",
-      "sentAt": "2026-10-13T15:41:20.855Z",
-      "title": "Western mathematicians fear AI makes them dumber while China builds an entire alliance for it"
-    },
-    {
-      "id": "u_265b4446",
-      "sentAt": "2026-10-13T15:41:20.855Z",
-      "title": "Western mathematicians fear AI makes them dumber while China builds an entire alliance for it"
-    },
-    {
-      "id": "u_324aa9d0",
-      "sentAt": "2026-10-13T06:03:13.838Z",
-      "title": "Anthropic: Small AI Models Could Self-Replicate on IoT"
-    },
-    {
-      "id": "u_cd6b7bd1",
-      "sentAt": "2026-10-13T06:03:13.838Z",
-      "title": "While companies are scrambling to introduce artificial intelligence (AI), Kolon Benet has launched a.. - 매일경제"
     }
   ]
 }
