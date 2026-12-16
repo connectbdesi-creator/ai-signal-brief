@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-15T04:40:25.323Z",
+  "updatedAt": "2026-12-16T02:01:21.991Z",
   "entries": [
+    {
+      "id": "u_44ebc6f0",
+      "sentAt": "2026-12-16T02:01:21.991Z",
+      "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI"
+    },
+    {
+      "id": "u_c0800ae3",
+      "sentAt": "2026-12-16T02:01:21.991Z",
+      "title": "Goodfire bags $200M in funding to help frontier labs understand their AI model’s behavior"
+    },
+    {
+      "id": "u_bf51ed89",
+      "sentAt": "2026-12-16T02:01:21.991Z",
+      "title": "Anthropic's 'Evidence from Scaling Agents' Report Explained: 43,000 Internal Agents and the Team Scaling Factor"
+    },
+    {
+      "id": "u_b0cb3abd",
+      "sentAt": "2026-12-16T02:01:21.991Z",
+      "title": "Is OpenAI Skydive Available on Windows? Release Status, Requirements, and Current Alternatives"
+    },
+    {
+      "id": "u_4189f5af",
+      "sentAt": "2026-12-16T02:01:21.991Z",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)"
+    },
     {
       "id": "u_f0926a14",
       "sentAt": "2026-12-15T04:40:25.323Z",
@@ -4975,31 +5000,6 @@
       "id": "u_cd6b7bd1",
       "sentAt": "2026-10-13T06:03:13.838Z",
       "title": "While companies are scrambling to introduce artificial intelligence (AI), Kolon Benet has launched a.. - 매일경제"
-    },
-    {
-      "id": "u_57101428",
-      "sentAt": "2026-10-13T06:03:13.838Z",
-      "title": "From Earth to Orbit, France’s Ecosystem Delivers Agentic Computing at Scale With NVIDIA"
-    },
-    {
-      "id": "u_a7090130",
-      "sentAt": "2026-10-13T06:03:13.838Z",
-      "title": "From Earth to Orbit, France’s Ecosystem Delivers Agentic Computing at Scale With NVIDIA"
-    },
-    {
-      "id": "u_48ec52ba",
-      "sentAt": "2026-10-13T06:03:13.838Z",
-      "title": "Anthropic cuts Claude AI model distillation attempts by up to 90% with new safeguards - Firstpost"
-    },
-    {
-      "id": "u_209fb0d2",
-      "sentAt": "2026-10-12T22:48:01.031Z",
-      "title": "Meta releases Muse Wonder AI models built to run personal and professional agents"
-    },
-    {
-      "id": "u_8783f9e0",
-      "sentAt": "2026-10-12T22:48:01.031Z",
-      "title": "Dell and Intel weigh the costs of enterprise AI scalability"
     }
   ]
 }
