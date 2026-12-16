@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-16T15:10:29.771Z",
+  "updatedAt": "2026-12-16T22:57:07.629Z",
   "entries": [
+    {
+      "id": "u_18533e1a",
+      "sentAt": "2026-12-16T22:57:07.629Z",
+      "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News"
+    },
+    {
+      "id": "u_ebd3a505",
+      "sentAt": "2026-12-16T22:57:07.629Z",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model"
+    },
+    {
+      "id": "u_a982cde9",
+      "sentAt": "2026-12-16T22:57:07.629Z",
+      "title": "States Sue OpenAI, Anthropic, Google and Meta Over AI Safety Risks and Potentially Dangerous Models - Benzinga"
+    },
+    {
+      "id": "u_f2bfafdc",
+      "sentAt": "2026-12-16T22:57:07.629Z",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI"
+    },
+    {
+      "id": "u_c93230ce",
+      "sentAt": "2026-12-16T22:57:07.629Z",
+      "title": "GPT-6.2 designed proteins that bound to their targets in laboratory tests"
+    },
     {
       "id": "u_a0e5c637",
       "sentAt": "2026-12-16T15:10:29.771Z",
@@ -4975,31 +5000,6 @@
       "id": "u_92152f47",
       "sentAt": "2026-10-13T21:03:03.771Z",
       "title": "b11596"
-    },
-    {
-      "id": "u_56105177",
-      "sentAt": "2026-10-13T21:03:03.771Z",
-      "title": "Michael Dell says AI needs safeguards and controls, and government has a role to play"
-    },
-    {
-      "id": "u_e9b7adde",
-      "sentAt": "2026-10-13T21:03:03.771Z",
-      "title": "Google says Gemini 4 Argon is a ‘powerhouse’ AI model, and anyone can pay for it - The Next Web"
-    },
-    {
-      "id": "u_af21013c",
-      "sentAt": "2026-10-13T21:03:03.771Z",
-      "title": "Facebook is giving users more control over their algorithm"
-    },
-    {
-      "id": "u_9137436",
-      "sentAt": "2026-10-13T15:41:20.855Z",
-      "title": "Q&A: Mars Perseverance Rover Distance Record"
-    },
-    {
-      "id": "u_797b548d",
-      "sentAt": "2026-10-13T15:41:20.855Z",
-      "title": "Companies rushed in on AI. Now some are pulling back"
     }
   ]
 }
