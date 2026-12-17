@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-16T22:57:07.629Z",
+  "updatedAt": "2026-12-17T05:06:03.289Z",
   "entries": [
+    {
+      "id": "u_ce1d0fb5",
+      "sentAt": "2026-12-17T05:06:03.289Z",
+      "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models - Troy Record"
+    },
+    {
+      "id": "u_646b9df7",
+      "sentAt": "2026-12-17T05:06:03.289Z",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)"
+    },
+    {
+      "id": "u_227e2ad7",
+      "sentAt": "2026-12-17T05:06:03.289Z",
+      "title": "Trump admin launches AI workforce hub to track impacts on the labor market - Nextgov/FCW"
+    },
+    {
+      "id": "u_f51c2946",
+      "sentAt": "2026-12-17T05:06:03.289Z",
+      "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models - SiliconANGLE"
+    },
+    {
+      "id": "u_b37f79e8",
+      "sentAt": "2026-12-17T05:06:03.289Z",
+      "title": "Google Debuts Gemini Model to Counter AI-Powered Cyberattacks - PYMNTS.com"
+    },
     {
       "id": "u_18533e1a",
       "sentAt": "2026-12-16T22:57:07.629Z",
@@ -4975,31 +5000,6 @@
       "id": "u_7d1b34a6",
       "sentAt": "2026-10-14T00:57:09.293Z",
       "title": "v1.106.0-rc.2"
-    },
-    {
-      "id": "u_91fb7460",
-      "sentAt": "2026-10-14T00:57:09.293Z",
-      "title": "Intel bets the next phase of AI belongs to the rightsized system, not the biggest one"
-    },
-    {
-      "id": "u_eba12c6",
-      "sentAt": "2026-10-14T00:57:09.293Z",
-      "title": "v2.56.0 (2026-10-13)"
-    },
-    {
-      "id": "u_c922196f",
-      "sentAt": "2026-10-14T00:57:09.293Z",
-      "title": "Science Corporation implants its vision-restoring chip in its first Stargardt disease patient"
-    },
-    {
-      "id": "u_4a226a2c",
-      "sentAt": "2026-10-13T21:03:03.771Z",
-      "title": "Building agents that transact with Anchor Browser and AgentCore payments"
-    },
-    {
-      "id": "u_92152f47",
-      "sentAt": "2026-10-13T21:03:03.771Z",
-      "title": "b11596"
     }
   ]
 }
