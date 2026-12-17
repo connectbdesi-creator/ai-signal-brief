@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-17T05:06:03.289Z",
+  "updatedAt": "2026-12-17T12:37:42.535Z",
   "entries": [
+    {
+      "id": "u_3ef2bab8",
+      "sentAt": "2026-12-17T12:37:42.535Z",
+      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations"
+    },
+    {
+      "id": "u_53ab6ab7",
+      "sentAt": "2026-12-17T12:37:42.535Z",
+      "title": "Google unveils Gemini Titanium cybersecurity AI model - Türkiye Today"
+    },
+    {
+      "id": "u_af23ba65",
+      "sentAt": "2026-12-17T12:37:42.535Z",
+      "title": "Shredded documents and silent conversations: Inside AI's age of exposure"
+    },
+    {
+      "id": "u_7888e054",
+      "sentAt": "2026-12-17T12:37:42.535Z",
+      "title": "These 10 charts show what changed in AI in 2026"
+    },
+    {
+      "id": "u_18ab3b70",
+      "sentAt": "2026-12-17T12:37:42.535Z",
+      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models"
+    },
     {
       "id": "u_ce1d0fb5",
       "sentAt": "2026-12-17T05:06:03.289Z",
@@ -4975,31 +5000,6 @@
       "id": "u_8e3328f",
       "sentAt": "2026-10-14T07:16:54.008Z",
       "title": "European Cities Deploy NVIDIA-Powered AI Agents to Run Smarter Urban Operations"
-    },
-    {
-      "id": "u_35db2ae3",
-      "sentAt": "2026-10-14T07:16:54.008Z",
-      "title": "[AINews] AI Engineer NYC: Gemini 4 Argon, Vals AI Benchmarks"
-    },
-    {
-      "id": "u_2105d0a6",
-      "sentAt": "2026-10-14T07:16:54.008Z",
-      "title": "Google Releases Gemini 4 Argon API With 1M Token Output Limit"
-    },
-    {
-      "id": "u_d2d8729e",
-      "sentAt": "2026-10-14T07:16:54.008Z",
-      "title": "Chainguard puts Claude Mythos on flaw hunting, secures coding agents and widens Libraries"
-    },
-    {
-      "id": "u_475a7ad9",
-      "sentAt": "2026-10-14T00:57:09.293Z",
-      "title": "Pluto Security nabs $42M to help enterprises secure their AI agents"
-    },
-    {
-      "id": "u_7d1b34a6",
-      "sentAt": "2026-10-14T00:57:09.293Z",
-      "title": "v1.106.0-rc.2"
     }
   ]
 }
