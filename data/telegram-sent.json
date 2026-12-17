@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-17T18:52:21.729Z",
+  "updatedAt": "2026-12-17T23:25:47.858Z",
   "entries": [
+    {
+      "id": "u_edd976c9",
+      "sentAt": "2026-12-17T23:25:47.858Z",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+    },
+    {
+      "id": "u_609fca4b",
+      "sentAt": "2026-12-17T23:25:47.858Z",
+      "title": "Anthropic's AI Agents Generate Hundreds of Biology Theories - Gizmodo"
+    },
+    {
+      "id": "u_2f238daa",
+      "sentAt": "2026-12-17T23:25:47.858Z",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s"
+    },
+    {
+      "id": "u_8ae91e78",
+      "sentAt": "2026-12-17T23:25:47.858Z",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models"
+    },
+    {
+      "id": "u_4f17e0e2",
+      "sentAt": "2026-12-17T23:25:47.858Z",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI"
+    },
     {
       "id": "u_f631d71e",
       "sentAt": "2026-12-17T18:52:21.729Z",
@@ -4975,31 +5000,6 @@
       "id": "u_aabe593d",
       "sentAt": "2026-10-14T18:23:20.562Z",
       "title": "Researchers tracked down a rogue fleet of Chinese AI agents in the wild and actually talked to it"
-    },
-    {
-      "id": "u_2bff0bd4",
-      "sentAt": "2026-10-14T18:23:20.562Z",
-      "title": "Apate sends AI agents undercover to get scammed so they can gather fraud intelligence"
-    },
-    {
-      "id": "u_73a6b6d3",
-      "sentAt": "2026-10-14T18:23:20.562Z",
-      "title": "Kyndryl will run AI agents inside Toyota Finance’s live IT operations - The Next Web"
-    },
-    {
-      "id": "u_9abf9330",
-      "sentAt": "2026-10-14T18:23:20.562Z",
-      "title": "OpenAI Amp Review, the Builder's Verdict on a General Agent"
-    },
-    {
-      "id": "u_5fb4015c",
-      "sentAt": "2026-10-14T13:28:07.841Z",
-      "title": "GPT-4o API Shutdown: January 14, 2027, Move to Luna"
-    },
-    {
-      "id": "u_7ed10130",
-      "sentAt": "2026-10-14T13:28:07.841Z",
-      "title": "Anthropic Warns: AI Models May Soon Spread Among Smart Devices in the Home - Computerworld"
     }
   ]
 }
