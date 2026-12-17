@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-17T12:37:42.535Z",
+  "updatedAt": "2026-12-17T18:52:21.729Z",
   "entries": [
+    {
+      "id": "u_f631d71e",
+      "sentAt": "2026-12-17T18:52:21.729Z",
+      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses"
+    },
+    {
+      "id": "u_6fa3444b",
+      "sentAt": "2026-12-17T18:52:21.729Z",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2"
+    },
+    {
+      "id": "u_98c1ef29",
+      "sentAt": "2026-12-17T18:52:21.729Z",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models"
+    },
+    {
+      "id": "u_c40bd06f",
+      "sentAt": "2026-12-17T18:52:21.729Z",
+      "title": "Claude will now let you trigger tasks and write emails by voice"
+    },
+    {
+      "id": "u_b3a9fc4",
+      "sentAt": "2026-12-17T18:52:21.729Z",
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch - CNBC"
+    },
     {
       "id": "u_3ef2bab8",
       "sentAt": "2026-12-17T12:37:42.535Z",
@@ -4975,31 +5000,6 @@
       "id": "u_7ed10130",
       "sentAt": "2026-10-14T13:28:07.841Z",
       "title": "Anthropic Warns: AI Models May Soon Spread Among Smart Devices in the Home - Computerworld"
-    },
-    {
-      "id": "u_81cef8d1",
-      "sentAt": "2026-10-14T13:28:07.841Z",
-      "title": "Harmonic Security raises $50M to govern how employees use AI tools"
-    },
-    {
-      "id": "u_97f8f125",
-      "sentAt": "2026-10-14T13:28:07.841Z",
-      "title": "Uvi raises $7.5M to help AI agents learn business context and run at eight times lower cost"
-    },
-    {
-      "id": "u_c0e114f7",
-      "sentAt": "2026-10-14T13:28:07.841Z",
-      "title": "Offensive security startup CodeWall launches with $4M for AI agents that attack enterprises"
-    },
-    {
-      "id": "u_6f1eda4b",
-      "sentAt": "2026-10-14T07:16:54.008Z",
-      "title": "European Cities Deploy NVIDIA-Powered AI Agents to Run Smarter Urban Operations"
-    },
-    {
-      "id": "u_8e3328f",
-      "sentAt": "2026-10-14T07:16:54.008Z",
-      "title": "European Cities Deploy NVIDIA-Powered AI Agents to Run Smarter Urban Operations"
     }
   ]
 }
