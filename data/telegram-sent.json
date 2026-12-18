@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-18T12:12:59.254Z",
+  "updatedAt": "2026-12-18T18:41:42.459Z",
   "entries": [
+    {
+      "id": "u_be99a80c",
+      "sentAt": "2026-12-18T18:41:42.459Z",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
+    },
+    {
+      "id": "u_251d7e7d",
+      "sentAt": "2026-12-18T18:41:42.459Z",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
+    },
+    {
+      "id": "u_5891ed7c",
+      "sentAt": "2026-12-18T18:41:42.459Z",
+      "title": "LG Unveils Its Brightest Ever UltraGear 5K2K OLED Gaming Monitor"
+    },
+    {
+      "id": "u_f52e3499",
+      "sentAt": "2026-12-18T18:41:42.459Z",
+      "title": "2026.51: Widgets and Workbenches"
+    },
+    {
+      "id": "u_7498d4a4",
+      "sentAt": "2026-12-18T18:41:42.459Z",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
+    },
     {
       "id": "u_d16cdfc9",
       "sentAt": "2026-12-18T12:12:59.254Z",
@@ -4975,31 +5000,6 @@
       "id": "u_4f00ca49",
       "sentAt": "2026-10-15T08:59:23.970Z",
       "title": "120ft raises angel funding to build autonomous microfactories run by humanoid robots"
-    },
-    {
-      "id": "u_be32e3b8",
-      "sentAt": "2026-10-15T08:59:23.970Z",
-      "title": "v1.107.0-dev.2"
-    },
-    {
-      "id": "u_8a80a42c",
-      "sentAt": "2026-10-15T08:59:23.970Z",
-      "title": "Stepfun Step-5-Preview released! (600B/27B-1M Context)"
-    },
-    {
-      "id": "u_fa5a559a",
-      "sentAt": "2026-10-15T08:59:23.970Z",
-      "title": "TypeSafe AI Releases Jev 1.14 With Images, Box Type and 262k Context"
-    },
-    {
-      "id": "u_df5ac92d",
-      "sentAt": "2026-10-15T03:48:59.627Z",
-      "title": "Tencent Cloud Rogue Agent Fleet: What Researchers Found"
-    },
-    {
-      "id": "u_79d65e3e",
-      "sentAt": "2026-10-15T03:48:59.627Z",
-      "title": "RISE Study: Newer AI Image Models Easier to Jailbreak"
     }
   ]
 }
