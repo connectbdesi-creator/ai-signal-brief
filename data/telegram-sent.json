@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-17T23:25:47.858Z",
+  "updatedAt": "2026-12-18T04:33:15.323Z",
   "entries": [
+    {
+      "id": "u_7f96765d",
+      "sentAt": "2026-12-18T04:33:15.323Z",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries"
+    },
+    {
+      "id": "u_6a410bfa",
+      "sentAt": "2026-12-18T04:33:15.323Z",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
+    },
+    {
+      "id": "u_235a5fca",
+      "sentAt": "2026-12-18T04:33:15.323Z",
+      "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants - SiliconANGLE"
+    },
+    {
+      "id": "u_4f537ddd",
+      "sentAt": "2026-12-18T04:33:15.323Z",
+      "title": "Governing AI agents comes down to these three questions - CIO"
+    },
+    {
+      "id": "u_fc2e4c29",
+      "sentAt": "2026-12-18T04:33:15.323Z",
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch"
+    },
     {
       "id": "u_edd976c9",
       "sentAt": "2026-12-17T23:25:47.858Z",
@@ -4975,31 +5000,6 @@
       "id": "u_2880b929",
       "sentAt": "2026-10-14T23:03:46.608Z",
       "title": "Crossing the Threshold: How OpenAI and Anthropic Approach Autonomy and Safety in Financial Agents"
-    },
-    {
-      "id": "u_e5eaef38",
-      "sentAt": "2026-10-14T23:03:46.608Z",
-      "title": "OpenAI sued by 8 states over ChatGPT safety concerns"
-    },
-    {
-      "id": "u_32e8218f",
-      "sentAt": "2026-10-14T23:03:46.608Z",
-      "title": "OpenAI sued by 8 states over ChatGPT safety concerns - CNBC"
-    },
-    {
-      "id": "u_680e3f0e",
-      "sentAt": "2026-10-14T23:03:46.608Z",
-      "title": "Agentic AI puts the CPU back in play as Dell pitches 13-to-1 server refreshes"
-    },
-    {
-      "id": "u_544e17da",
-      "sentAt": "2026-10-14T18:23:20.562Z",
-      "title": "Researchers tracked down a rogue fleet of Chinese AI agents in the wild and actually talked to it"
-    },
-    {
-      "id": "u_aabe593d",
-      "sentAt": "2026-10-14T18:23:20.562Z",
-      "title": "Researchers tracked down a rogue fleet of Chinese AI agents in the wild and actually talked to it"
     }
   ]
 }
