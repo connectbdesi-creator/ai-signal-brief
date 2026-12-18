@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-18T04:33:15.323Z",
+  "updatedAt": "2026-12-18T12:12:59.254Z",
   "entries": [
+    {
+      "id": "u_d16cdfc9",
+      "sentAt": "2026-12-18T12:12:59.254Z",
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge"
+    },
+    {
+      "id": "u_5aab0ea1",
+      "sentAt": "2026-12-18T12:12:59.254Z",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China"
+    },
+    {
+      "id": "u_ea645207",
+      "sentAt": "2026-12-18T12:12:59.254Z",
+      "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM — gzip leaves about 233MB but finishes in seconds - Tom's Hardware"
+    },
+    {
+      "id": "u_62d95682",
+      "sentAt": "2026-12-18T12:12:59.254Z",
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting"
+    },
+    {
+      "id": "u_3e0c3a",
+      "sentAt": "2026-12-18T12:12:59.254Z",
+      "title": "AI Agents Are Raising The Stakes For Message Reliability"
+    },
     {
       "id": "u_7f96765d",
       "sentAt": "2026-12-18T04:33:15.323Z",
@@ -4975,31 +5000,6 @@
       "id": "u_79d65e3e",
       "sentAt": "2026-10-15T03:48:59.627Z",
       "title": "RISE Study: Newer AI Image Models Easier to Jailbreak"
-    },
-    {
-      "id": "u_25242b03",
-      "sentAt": "2026-10-15T03:48:59.627Z",
-      "title": "Iowa sues OpenAI over ChatGPT child safety - The Gazette"
-    },
-    {
-      "id": "u_2d274446",
-      "sentAt": "2026-10-15T03:48:59.627Z",
-      "title": "The Most Common Questions About Agent Evals, Answered"
-    },
-    {
-      "id": "u_1bafd2fd",
-      "sentAt": "2026-10-15T03:48:59.627Z",
-      "title": "Ricursive Intelligence is betting on AI-designed chips to help solve the compute crisis"
-    },
-    {
-      "id": "u_5425f4c2",
-      "sentAt": "2026-10-14T23:03:46.608Z",
-      "title": "v1.106.0-rc.3"
-    },
-    {
-      "id": "u_2880b929",
-      "sentAt": "2026-10-14T23:03:46.608Z",
-      "title": "Crossing the Threshold: How OpenAI and Anthropic Approach Autonomy and Safety in Financial Agents"
     }
   ]
 }
