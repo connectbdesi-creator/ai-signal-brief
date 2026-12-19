@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-18T23:26:08.359Z",
+  "updatedAt": "2026-12-19T04:27:31.612Z",
   "entries": [
+    {
+      "id": "u_df17be6f",
+      "sentAt": "2026-12-19T04:27:31.612Z",
+      "title": "Anthropic Will Block Claude From Some AI Research"
+    },
+    {
+      "id": "u_146f272e",
+      "sentAt": "2026-12-19T04:27:31.612Z",
+      "title": "ChatGPT helped a man fight Airbnb. Now he faces sanctions for his use of AI"
+    },
+    {
+      "id": "u_facdeb00",
+      "sentAt": "2026-12-19T04:27:31.612Z",
+      "title": "OpenAI researchers struggle to track decisions made by AI agents during experiments - The Indian Express"
+    },
+    {
+      "id": "u_428fadf7",
+      "sentAt": "2026-12-19T04:27:31.612Z",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute"
+    },
+    {
+      "id": "u_c3bc8186",
+      "sentAt": "2026-12-19T04:27:31.612Z",
+      "title": "Google, OpenAI and Meta release new AI models"
+    },
     {
       "id": "u_903c9aba",
       "sentAt": "2026-12-18T23:26:08.359Z",
@@ -4975,31 +5000,6 @@
       "id": "u_d81cd82d",
       "sentAt": "2026-10-15T19:45:50.899Z",
       "title": "Anthropic just opened its doors to outside safety watchdogs. Here's how it will work."
-    },
-    {
-      "id": "u_fb015e9",
-      "sentAt": "2026-10-15T19:45:50.899Z",
-      "title": "Muse Spark Open is Meta's answer to Qwen, GLM, and Kimi in the open-weight race"
-    },
-    {
-      "id": "u_f30d151c",
-      "sentAt": "2026-10-15T19:45:50.899Z",
-      "title": "langchain-core==1.6.11"
-    },
-    {
-      "id": "u_1a9e0a24",
-      "sentAt": "2026-10-15T19:45:50.899Z",
-      "title": "Meta and Apple team up to make Muse AI models run better on Macs"
-    },
-    {
-      "id": "u_3e1d000",
-      "sentAt": "2026-10-15T14:44:42.781Z",
-      "title": "How Windows is being optimized for Nvidia’s RTX Spark laptops"
-    },
-    {
-      "id": "u_2346d48",
-      "sentAt": "2026-10-15T14:44:42.781Z",
-      "title": "Google’s Universal Cart shopping tool launches in the US"
     }
   ]
 }
