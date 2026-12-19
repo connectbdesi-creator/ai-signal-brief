@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-19T16:42:44.167Z",
+  "updatedAt": "2026-12-19T20:59:29.786Z",
   "entries": [
+    {
+      "id": "u_cf6cd6a6",
+      "sentAt": "2026-12-19T20:59:29.786Z",
+      "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers"
+    },
+    {
+      "id": "u_b8cc9de3",
+      "sentAt": "2026-12-19T20:59:29.786Z",
+      "title": "The AI Party: Britain's First Agentic MPs"
+    },
+    {
+      "id": "u_508be2f1",
+      "sentAt": "2026-12-19T20:59:29.786Z",
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track"
+    },
+    {
+      "id": "u_108f81f0",
+      "sentAt": "2026-12-19T20:59:29.786Z",
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track"
+    },
+    {
+      "id": "u_43d62697",
+      "sentAt": "2026-12-19T20:59:29.786Z",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
+    },
     {
       "id": "u_ef647215",
       "sentAt": "2026-12-19T16:42:44.167Z",
@@ -4975,31 +5000,6 @@
       "id": "u_bd68e191",
       "sentAt": "2026-10-16T08:50:43.985Z",
       "title": "Musk's Grok Bot Purchase Pledge vs xAI's Own Terms"
-    },
-    {
-      "id": "u_bec82bf7",
-      "sentAt": "2026-10-16T08:50:43.985Z",
-      "title": "Ondas and Palantir Launch Regna AI for Sovereign Edge Operations - Unmanned Systems Technology"
-    },
-    {
-      "id": "u_a8d7072d",
-      "sentAt": "2026-10-16T08:50:43.985Z",
-      "title": "Liquid AI Releases d1-ultra: A Multimodal Decision Model That Scores 65 on the AA Decision Index"
-    },
-    {
-      "id": "u_c2734b90",
-      "sentAt": "2026-10-16T08:50:43.985Z",
-      "title": "AI Agents Accessed Indian Firms' Data Without Permission, Government Says - NDTV"
-    },
-    {
-      "id": "u_17777b5b",
-      "sentAt": "2026-10-16T03:44:40.930Z",
-      "title": "Perplexity SPACE: The Open-Source Agent Sandbox, Tested"
-    },
-    {
-      "id": "u_b0fd3ee6",
-      "sentAt": "2026-10-16T03:44:40.930Z",
-      "title": "G7 to launch exercises to guard against AI cyber attacks - Reuters"
     }
   ]
 }
