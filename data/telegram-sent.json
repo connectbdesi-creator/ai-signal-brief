@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-19T11:40:14.326Z",
+  "updatedAt": "2026-12-19T16:42:44.167Z",
   "entries": [
+    {
+      "id": "u_ef647215",
+      "sentAt": "2026-12-19T16:42:44.167Z",
+      "title": "Forty AI agents took a food multinational apart and extracted 37GB of data"
+    },
+    {
+      "id": "u_8579e30b",
+      "sentAt": "2026-12-19T16:42:44.167Z",
+      "title": "AI shopping agents: Will artificial intelligence take over holiday shopping? - Modern Ghana"
+    },
+    {
+      "id": "u_aac61107",
+      "sentAt": "2026-12-19T16:42:44.167Z",
+      "title": "The security nightmare hiding inside OpenAI's Skydive"
+    },
+    {
+      "id": "u_128f8c42",
+      "sentAt": "2026-12-19T16:42:44.167Z",
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google"
+    },
+    {
+      "id": "u_ad44f732",
+      "sentAt": "2026-12-19T16:42:44.167Z",
+      "title": "The year AI got better, and the backlash got worse"
+    },
     {
       "id": "u_60e74115",
       "sentAt": "2026-12-19T11:40:14.326Z",
@@ -4975,31 +5000,6 @@
       "id": "u_b0fd3ee6",
       "sentAt": "2026-10-16T03:44:40.930Z",
       "title": "G7 to launch exercises to guard against AI cyber attacks - Reuters"
-    },
-    {
-      "id": "u_3d72ec3b",
-      "sentAt": "2026-10-16T03:44:40.930Z",
-      "title": "b11675"
-    },
-    {
-      "id": "u_3204690c",
-      "sentAt": "2026-10-16T03:44:40.930Z",
-      "title": "AI agents on Tencent Cloud try to break into Alibaba’s Amap: researchers - South China Morning Post"
-    },
-    {
-      "id": "u_1b489e33",
-      "sentAt": "2026-10-16T03:44:40.930Z",
-      "title": "5 AI Marketing Shifts Every CMO Should Be Watching In 2027"
-    },
-    {
-      "id": "u_d3991386",
-      "sentAt": "2026-10-15T22:56:59.663Z",
-      "title": "AI model decodes the language cells use to communicate"
-    },
-    {
-      "id": "u_8002ea5c",
-      "sentAt": "2026-10-15T22:56:59.663Z",
-      "title": "Meta launches an open-weight AI model that runs on Macs"
     }
   ]
 }
