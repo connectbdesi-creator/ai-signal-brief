@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-20T14:10:16.606Z",
+  "updatedAt": "2026-12-20T19:51:28.163Z",
   "entries": [
+    {
+      "id": "u_4efad0f3",
+      "sentAt": "2026-12-20T19:51:28.163Z",
+      "title": "A training method adapts an agent's instructions to what it can observe in tumor images"
+    },
+    {
+      "id": "u_b9064d36",
+      "sentAt": "2026-12-20T19:51:28.163Z",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models"
+    },
+    {
+      "id": "u_f14e1600",
+      "sentAt": "2026-12-20T19:51:28.163Z",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
+    },
+    {
+      "id": "u_272c2dfd",
+      "sentAt": "2026-12-20T19:51:28.163Z",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
+    },
+    {
+      "id": "u_f84b2743",
+      "sentAt": "2026-12-20T19:51:28.163Z",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+    },
     {
       "id": "u_5e17f710",
       "sentAt": "2026-12-20T14:10:16.606Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f9423bc8",
       "sentAt": "2026-10-17T03:35:01.677Z",
       "title": "Microsoft reveals cutting-edge MAI-Base-2 model with 2T parameters"
-    },
-    {
-      "id": "u_6c513729",
-      "sentAt": "2026-10-17T03:35:01.677Z",
-      "title": "v0.32.0rc3: [Bugfix] Fix NaN output of the Mamba2 chunk scan kernel on sm90 (#61718)"
-    },
-    {
-      "id": "u_9300f2b7",
-      "sentAt": "2026-10-17T03:35:01.677Z",
-      "title": "Perplexity Open-Sources SPACE, a Firecracker MicroVM Sandbox for AI Agents"
-    },
-    {
-      "id": "u_a04acb28",
-      "sentAt": "2026-10-17T03:35:01.677Z",
-      "title": "Reflection AI open-sources Beam’s weights, post-training recipes"
-    },
-    {
-      "id": "u_eb7ff747",
-      "sentAt": "2026-10-16T22:40:18.057Z",
-      "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang"
-    },
-    {
-      "id": "u_a7cd115",
-      "sentAt": "2026-10-16T22:40:18.057Z",
-      "title": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore"
     }
   ]
 }
