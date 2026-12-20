@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-20T07:44:47.554Z",
+  "updatedAt": "2026-12-20T14:10:16.606Z",
   "entries": [
+    {
+      "id": "u_5e17f710",
+      "sentAt": "2026-12-20T14:10:16.606Z",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all"
+    },
+    {
+      "id": "u_b7892791",
+      "sentAt": "2026-12-20T14:10:16.606Z",
+      "title": "Choosing an LLM Serving Stack"
+    },
+    {
+      "id": "u_32642126",
+      "sentAt": "2026-12-20T14:10:16.606Z",
+      "title": "NVIDIA tunes Nemotron 3.5 to decide when a coding agent can hand off a task"
+    },
+    {
+      "id": "u_28e14f1f",
+      "sentAt": "2026-12-20T14:10:16.606Z",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai"
+    },
+    {
+      "id": "u_4268c7ce",
+      "sentAt": "2026-12-20T14:10:16.606Z",
+      "title": "LivenDB: The database for data in motion – built for people and AI agents"
+    },
     {
       "id": "u_9d0f0233",
       "sentAt": "2026-12-20T07:44:47.554Z",
@@ -4975,31 +5000,6 @@
       "id": "u_a7cd115",
       "sentAt": "2026-10-16T22:40:18.057Z",
       "title": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore"
-    },
-    {
-      "id": "u_25a7b32e",
-      "sentAt": "2026-10-16T22:40:18.057Z",
-      "title": "Utah AI sandbox launches new health care pilots — with question marks - Nextgov/FCW"
-    },
-    {
-      "id": "u_88a8e2d4",
-      "sentAt": "2026-10-16T22:40:18.057Z",
-      "title": "langchain-core==1.6.12"
-    },
-    {
-      "id": "u_b4cd15c7",
-      "sentAt": "2026-10-16T22:40:18.057Z",
-      "title": "India becomes the latest country to report rogue AI agent activity"
-    },
-    {
-      "id": "u_e299876a",
-      "sentAt": "2026-10-16T19:26:34.716Z",
-      "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs"
-    },
-    {
-      "id": "u_fcce8b44",
-      "sentAt": "2026-10-16T19:26:34.716Z",
-      "title": "ChatGPT becomes a full Chrome browser assistant that reads and acts on your open tabs"
     }
   ]
 }
