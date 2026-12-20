@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-20T19:51:28.163Z",
+  "updatedAt": "2026-12-20T23:11:05.313Z",
   "entries": [
+    {
+      "id": "u_907f928f",
+      "sentAt": "2026-12-20T23:11:05.313Z",
+      "title": "Why Ten Frontier AI Models Missed a $90 Fastmail Receipt"
+    },
+    {
+      "id": "u_1dbb32bd",
+      "sentAt": "2026-12-20T23:11:05.313Z",
+      "title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer"
+    },
+    {
+      "id": "u_99fd5f91",
+      "sentAt": "2026-12-20T23:11:05.313Z",
+      "title": "Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)"
+    },
+    {
+      "id": "u_91b1d1db",
+      "sentAt": "2026-12-20T23:11:05.313Z",
+      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents"
+    },
+    {
+      "id": "u_b4afd200",
+      "sentAt": "2026-12-20T23:11:05.313Z",
+      "title": "FTC Accuses Google of Ignoring Internal Warnings About Gemini for Minors"
+    },
     {
       "id": "u_4efad0f3",
       "sentAt": "2026-12-20T19:51:28.163Z",
@@ -4975,31 +5000,6 @@
       "id": "u_1ccd3061",
       "sentAt": "2026-10-17T08:21:31.838Z",
       "title": "China AI Export Controls: 2T Models and Agents Listed"
-    },
-    {
-      "id": "u_2f7250a3",
-      "sentAt": "2026-10-17T08:21:31.838Z",
-      "title": "Anthropic's Draft AI Safety Bill: What It Would Do"
-    },
-    {
-      "id": "u_42288853",
-      "sentAt": "2026-10-17T08:21:31.838Z",
-      "title": "20 Jev Alternatives: The Decision Models Taking On TypeSafe in 2026"
-    },
-    {
-      "id": "u_a012b3dc",
-      "sentAt": "2026-10-17T08:21:31.838Z",
-      "title": "StepFun Releases Step 5 Preview Open Weights: 600B MoE, 27B Active, 1M Context"
-    },
-    {
-      "id": "u_e4eba9af",
-      "sentAt": "2026-10-17T03:35:01.677Z",
-      "title": "Anthropic Quietly Pushes AI Safety Bill That Would Limit Government Power to Block Dangerous Models - Law Commentary"
-    },
-    {
-      "id": "u_f9423bc8",
-      "sentAt": "2026-10-17T03:35:01.677Z",
-      "title": "Microsoft reveals cutting-edge MAI-Base-2 model with 2T parameters"
     }
   ]
 }
