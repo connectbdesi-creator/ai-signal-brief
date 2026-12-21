@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-20T23:11:05.313Z",
+  "updatedAt": "2026-12-21T04:41:33.320Z",
   "entries": [
+    {
+      "id": "u_27fc103e",
+      "sentAt": "2026-12-21T04:41:33.320Z",
+      "title": "OpenAI Halts EIM1 AI Model After Agents Train ‘Daughter’ Model - ClashReport"
+    },
+    {
+      "id": "u_48b14ce6",
+      "sentAt": "2026-12-21T04:41:33.320Z",
+      "title": "AI agents were told to research computer chips. They made music and staged a wedding instead. - The Washington Post"
+    },
+    {
+      "id": "u_8ee64686",
+      "sentAt": "2026-12-21T04:41:33.320Z",
+      "title": "Who Is Legally Liable When AI Agents Act on Our Behalf? - Law Commentary"
+    },
+    {
+      "id": "u_ec3b6aac",
+      "sentAt": "2026-12-21T04:41:33.320Z",
+      "title": "OpenAI halts experimental model after AI agents go off task - Yahoo Tech"
+    },
+    {
+      "id": "u_d1073b2e",
+      "sentAt": "2026-12-21T04:41:33.320Z",
+      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours? - MarketWatch"
+    },
     {
       "id": "u_907f928f",
       "sentAt": "2026-12-20T23:11:05.313Z",
@@ -4975,31 +5000,6 @@
       "id": "u_e2c33a1f",
       "sentAt": "2026-10-17T13:31:03.820Z",
       "title": "Websites are closing their doors to AI agents"
-    },
-    {
-      "id": "u_c364e3f",
-      "sentAt": "2026-10-17T13:31:03.820Z",
-      "title": "b11710"
-    },
-    {
-      "id": "u_d4d73c70",
-      "sentAt": "2026-10-17T13:31:03.820Z",
-      "title": "Exclusive: Musk tells Isaacson \"AI and robots\" will need to fix deficit"
-    },
-    {
-      "id": "u_53cd48e3",
-      "sentAt": "2026-10-17T13:31:03.820Z",
-      "title": "b11709: model : add Kolibri-1 (Aleph-Alpha) support (#30673)"
-    },
-    {
-      "id": "u_737592e0",
-      "sentAt": "2026-10-17T08:21:31.838Z",
-      "title": "Claude Writes 90% of Claude Code: How Review Keeps Up"
-    },
-    {
-      "id": "u_1ccd3061",
-      "sentAt": "2026-10-17T08:21:31.838Z",
-      "title": "China AI Export Controls: 2T Models and Agents Listed"
     }
   ]
 }
