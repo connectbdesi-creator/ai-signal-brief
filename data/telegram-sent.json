@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-21T22:53:04.477Z",
+  "updatedAt": "2026-12-22T05:57:59.477Z",
   "entries": [
+    {
+      "id": "u_21b821ce",
+      "sentAt": "2026-12-22T05:57:59.477Z",
+      "title": "OpenAI pulls the plug on AI agents after virtual wedding and 'daughter' - Escudo Digital"
+    },
+    {
+      "id": "u_eaec8516",
+      "sentAt": "2026-12-22T05:57:59.477Z",
+      "title": "UK looks to allies to help build sovereign AI models"
+    },
+    {
+      "id": "u_551d780e",
+      "sentAt": "2026-12-22T05:57:59.477Z",
+      "title": "Cline: Open-source AI coding agent for VS Code"
+    },
+    {
+      "id": "u_25adc360",
+      "sentAt": "2026-12-22T05:57:59.477Z",
+      "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head"
+    },
+    {
+      "id": "u_6d9760a2",
+      "sentAt": "2026-12-22T05:57:59.477Z",
+      "title": "Agent harness developer Earendil raises $25M in seed funding"
+    },
     {
       "id": "u_830fc218",
       "sentAt": "2026-12-21T22:53:04.477Z",
@@ -4975,31 +5000,6 @@
       "id": "u_305fea66",
       "sentAt": "2026-10-17T20:18:32.756Z",
       "title": "v1.103.5"
-    },
-    {
-      "id": "u_77a2844d",
-      "sentAt": "2026-10-17T20:18:32.756Z",
-      "title": "Anthropics' Claude cracks a 25-year-old NSA cryptography mystery in under 30 minutes"
-    },
-    {
-      "id": "u_724c86af",
-      "sentAt": "2026-10-17T20:18:32.756Z",
-      "title": "b11712"
-    },
-    {
-      "id": "u_4a5c1720",
-      "sentAt": "2026-10-17T20:18:32.756Z",
-      "title": "Deepseek V4.1 Flash 1017 beats larger rivals in agentic tasks while once again massively cutting per-task costs"
-    },
-    {
-      "id": "u_dc14e537",
-      "sentAt": "2026-10-17T16:54:35.130Z",
-      "title": "Preprint reports strong results for a multimodal UAV vision system"
-    },
-    {
-      "id": "u_5e3555f0",
-      "sentAt": "2026-10-17T16:54:35.130Z",
-      "title": "Why Britain should reject the lure of cheap – and scary – Chinese AI"
     }
   ]
 }
