@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-22T05:57:59.477Z",
+  "updatedAt": "2026-12-22T13:50:45.161Z",
   "entries": [
+    {
+      "id": "u_a053b851",
+      "sentAt": "2026-12-22T13:50:45.161Z",
+      "title": "Kimi K3.2 Flash: Price, Benchmarks and Limits"
+    },
+    {
+      "id": "u_1f312f59",
+      "sentAt": "2026-12-22T13:50:45.161Z",
+      "title": "Software Singularity: What Boris Cherny Means by It"
+    },
+    {
+      "id": "u_845c000d",
+      "sentAt": "2026-12-22T13:50:45.161Z",
+      "title": "Stanford CS329Z: Free Course on Building AI Agents"
+    },
+    {
+      "id": "u_b01e2c29",
+      "sentAt": "2026-12-22T13:50:45.161Z",
+      "title": "200 AI Agents Built a Language Model by Hand: Loch Ericht"
+    },
+    {
+      "id": "u_54e55a9",
+      "sentAt": "2026-12-22T13:50:45.161Z",
+      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break"
+    },
     {
       "id": "u_21b821ce",
       "sentAt": "2026-12-22T05:57:59.477Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f4b8dd13",
       "sentAt": "2026-10-17T23:51:20.550Z",
       "title": "RTX Spark Ignites Global Celebration as New Windows PCs Arrive"
-    },
-    {
-      "id": "u_7710b786",
-      "sentAt": "2026-10-17T23:51:20.550Z",
-      "title": "Meet Kyutai REKI: The 2.4B VLA Model Bringing Efficient Memory to Robot Manipulation"
-    },
-    {
-      "id": "u_db3a084d",
-      "sentAt": "2026-10-17T23:51:20.550Z",
-      "title": "Deepseek V4.1 Flash 1017 beats larger rivals in agentic tasks while once again massively cutting per-task costs"
-    },
-    {
-      "id": "u_4d08a622",
-      "sentAt": "2026-10-17T23:51:20.550Z",
-      "title": "AI models hide mistakes in their own work reports, but one sentence in your prompt can help"
-    },
-    {
-      "id": "u_89621bc2",
-      "sentAt": "2026-10-17T20:18:32.756Z",
-      "title": "Replit is no longer working with Anthropic, CEO says"
-    },
-    {
-      "id": "u_305fea66",
-      "sentAt": "2026-10-17T20:18:32.756Z",
-      "title": "v1.103.5"
     }
   ]
 }
