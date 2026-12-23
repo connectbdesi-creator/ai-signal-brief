@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-22T20:16:27.342Z",
+  "updatedAt": "2026-12-23T01:59:43.348Z",
   "entries": [
+    {
+      "id": "u_548410b7",
+      "sentAt": "2026-12-23T01:59:43.348Z",
+      "title": "Three insights you might have missed from theCUBE’s coverage of Infor Velocity Week"
+    },
+    {
+      "id": "u_1731ae31",
+      "sentAt": "2026-12-23T01:59:43.348Z",
+      "title": "Mistral AI and NVIDIA Release Mistral 5 Nano Preview (NemoChonk 95B-A7B) With 1M Context on a Single GPU"
+    },
+    {
+      "id": "u_c79b1d8d",
+      "sentAt": "2026-12-23T01:59:43.348Z",
+      "title": "OpenAI Launches Voyager Program and GPT-Ada Frontier Model in Gated Preview on Amazon Bedrock"
+    },
+    {
+      "id": "u_6bae4036",
+      "sentAt": "2026-12-23T01:59:43.348Z",
+      "title": "llm-anthropic 0.32"
+    },
+    {
+      "id": "u_77dc53ce",
+      "sentAt": "2026-12-23T01:59:43.348Z",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"
+    },
     {
       "id": "u_56c6d26d",
       "sentAt": "2026-12-22T20:16:27.342Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f68a96a1",
       "sentAt": "2026-10-18T13:49:59.015Z",
       "title": "Anthropic has nearly stopped hiring junior staff because AI agents now work six times as many hours"
-    },
-    {
-      "id": "u_af2250b4",
-      "sentAt": "2026-10-18T13:49:59.015Z",
-      "title": "Anthropic has nearly stopped hiring junior staff because AI agents now work six times as many hours"
-    },
-    {
-      "id": "u_944f7b70",
-      "sentAt": "2026-10-18T13:49:59.015Z",
-      "title": "Four Gemini 4 Argon agents beat Minecraft without any human help"
-    },
-    {
-      "id": "u_582f0d6e",
-      "sentAt": "2026-10-18T13:49:59.015Z",
-      "title": "Four Gemini 4 Argon agents beat Minecraft without any human help"
-    },
-    {
-      "id": "u_e963c14",
-      "sentAt": "2026-10-18T13:49:59.015Z",
-      "title": "[P] asmsense: 228k stripped x86-64 functions with source-aware labels, and a map of the data we still lack. [P]"
-    },
-    {
-      "id": "u_7fa95936",
-      "sentAt": "2026-10-18T08:41:34.253Z",
-      "title": "OpenAI Aurora Models: Three New Alphas, No Docs Yet"
     }
   ]
 }
