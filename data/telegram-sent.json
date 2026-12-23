@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-23T08:40:35.214Z",
+  "updatedAt": "2026-12-23T17:05:08.775Z",
   "entries": [
+    {
+      "id": "u_17d970ab",
+      "sentAt": "2026-12-23T17:05:08.775Z",
+      "title": "NECC launching new Center for Applied Artificial Intelligence - SuperTalk 92.9"
+    },
+    {
+      "id": "u_cbc95e14",
+      "sentAt": "2026-12-23T17:05:08.775Z",
+      "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn"
+    },
+    {
+      "id": "u_5f6ce3e5",
+      "sentAt": "2026-12-23T17:05:08.775Z",
+      "title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research"
+    },
+    {
+      "id": "u_809b41b8",
+      "sentAt": "2026-12-23T17:05:08.775Z",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
+    },
+    {
+      "id": "u_d6b9295e",
+      "sentAt": "2026-12-23T17:05:08.775Z",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
+    },
     {
       "id": "u_f0aaf916",
       "sentAt": "2026-12-23T08:40:35.214Z",
@@ -4975,31 +5000,6 @@
       "id": "u_33ac7367",
       "sentAt": "2026-10-18T20:18:09.175Z",
       "title": "72 hours, four big open weights drops. The only one that fits in 24GB came from NVIDIA, of all companies."
-    },
-    {
-      "id": "u_19d17171",
-      "sentAt": "2026-10-18T20:18:09.175Z",
-      "title": "Embedding model can be used to search text inside image"
-    },
-    {
-      "id": "u_f73e297e",
-      "sentAt": "2026-10-18T20:18:09.175Z",
-      "title": "TinyFish Makes Search Free: What It Really Costs an AI Agent to Read the Web"
-    },
-    {
-      "id": "u_ae0081ab",
-      "sentAt": "2026-10-18T20:18:09.175Z",
-      "title": "b11721"
-    },
-    {
-      "id": "u_2c4ccf59",
-      "sentAt": "2026-10-18T20:18:09.175Z",
-      "title": "Teradyne launches edge artificial intelligence tester: what it means for Teradyne stock - ad-hoc-news.de"
-    },
-    {
-      "id": "u_60e3b5dd",
-      "sentAt": "2026-10-18T17:09:24.910Z",
-      "title": "Proof Before Reuse: showing agents only what later sessions reproduced keeps a poisoned skill out of procedural memory [R]"
     }
   ]
 }
