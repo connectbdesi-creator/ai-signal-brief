@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-23T01:59:43.348Z",
+  "updatedAt": "2026-12-23T08:40:35.214Z",
   "entries": [
+    {
+      "id": "u_f0aaf916",
+      "sentAt": "2026-12-23T08:40:35.214Z",
+      "title": "Misbehavior by Anthropic AI agents becoming harder to detect: report - The Economic Times"
+    },
+    {
+      "id": "u_d1aaeecd",
+      "sentAt": "2026-12-23T08:40:35.214Z",
+      "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents"
+    },
+    {
+      "id": "u_c421256a",
+      "sentAt": "2026-12-23T08:40:35.214Z",
+      "title": "ChatGPT Voice use in India jumps 7-fold; AI agents to go mainstream in 2027 - Business Standard"
+    },
+    {
+      "id": "u_2e9251c4",
+      "sentAt": "2026-12-23T08:40:35.214Z",
+      "title": "DriveTutor turns simulated driving failures into demonstrations to train compact models"
+    },
+    {
+      "id": "u_d1f32d48",
+      "sentAt": "2026-12-23T08:40:35.214Z",
+      "title": "A Google DeepMind leader explains his beef with personal AI agents"
+    },
     {
       "id": "u_548410b7",
       "sentAt": "2026-12-23T01:59:43.348Z",
@@ -4975,31 +5000,6 @@
       "id": "u_60e3b5dd",
       "sentAt": "2026-10-18T17:09:24.910Z",
       "title": "Proof Before Reuse: showing agents only what later sessions reproduced keeps a poisoned skill out of procedural memory [R]"
-    },
-    {
-      "id": "u_380c4168",
-      "sentAt": "2026-10-18T17:09:24.910Z",
-      "title": "Formal Specifications for AI Coding Agents, End to End"
-    },
-    {
-      "id": "u_b02ab056",
-      "sentAt": "2026-10-18T17:09:24.910Z",
-      "title": "Teradyne launches edge artificial intelligence tester: what it means for Teradyne stock - ad-hoc-news.de"
-    },
-    {
-      "id": "u_841456d1",
-      "sentAt": "2026-10-18T17:09:24.910Z",
-      "title": "AI companies scraped the web. Now they want to learn how you work."
-    },
-    {
-      "id": "u_37932bf2",
-      "sentAt": "2026-10-18T17:09:24.910Z",
-      "title": "Anthropic’s proposed AI safety bill only kicks in if 50 deaths or $1 billion in damages are on the line — proposal would effectively make the Commerce Department the only agency capable of stopping an AI model - Tom's Hardware"
-    },
-    {
-      "id": "u_f68a96a1",
-      "sentAt": "2026-10-18T13:49:59.015Z",
-      "title": "Anthropic has nearly stopped hiring junior staff because AI agents now work six times as many hours"
     }
   ]
 }
