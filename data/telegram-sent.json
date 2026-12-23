@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-23T17:05:08.775Z",
+  "updatedAt": "2026-12-23T22:40:58.798Z",
   "entries": [
+    {
+      "id": "u_72bd348e",
+      "sentAt": "2026-12-23T22:40:58.798Z",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+    },
+    {
+      "id": "u_2f663462",
+      "sentAt": "2026-12-23T22:40:58.798Z",
+      "title": "Northeast State launches AI center to prepare students as lawmakers push for regulation - WCYB"
+    },
+    {
+      "id": "u_c0148d80",
+      "sentAt": "2026-12-23T22:40:58.798Z",
+      "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today"
+    },
+    {
+      "id": "u_ae4546db",
+      "sentAt": "2026-12-23T22:40:58.798Z",
+      "title": "vLLM Quick Start"
+    },
+    {
+      "id": "u_e7850c34",
+      "sentAt": "2026-12-23T22:40:58.798Z",
+      "title": "AI Benchmarking \"@Home\" ?"
+    },
     {
       "id": "u_17d970ab",
       "sentAt": "2026-12-23T17:05:08.775Z",
@@ -4975,31 +5000,6 @@
       "id": "u_6798adf6",
       "sentAt": "2026-10-18T23:59:29.262Z",
       "title": "Little Sweet Room Challenge | Strata Fork | Qwen 3.8 FN NVFP4 | DeepSeek Harness"
-    },
-    {
-      "id": "u_9f067e75",
-      "sentAt": "2026-10-18T23:59:29.262Z",
-      "title": "DeepSeek releases updated V4.1-Flash model it says completes tasks faster"
-    },
-    {
-      "id": "u_bc4efa97",
-      "sentAt": "2026-10-18T23:59:29.262Z",
-      "title": "Google Open Sources Harness2 for Self Improving AI Agents"
-    },
-    {
-      "id": "u_3464f87b",
-      "sentAt": "2026-10-18T23:59:29.262Z",
-      "title": "Veer records fewer deceptive outcomes in web-agent tests"
-    },
-    {
-      "id": "u_cb8e8a38",
-      "sentAt": "2026-10-18T23:59:29.262Z",
-      "title": "AI training filter shows benchmark gains, but costs more compute"
-    },
-    {
-      "id": "u_33ac7367",
-      "sentAt": "2026-10-18T20:18:09.175Z",
-      "title": "72 hours, four big open weights drops. The only one that fits in 24GB came from NVIDIA, of all companies."
     }
   ]
 }
