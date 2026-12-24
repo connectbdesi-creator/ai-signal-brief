@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-24T19:51:30.298Z",
+  "updatedAt": "2026-12-24T23:58:56.760Z",
   "entries": [
+    {
+      "id": "u_1e1b1429",
+      "sentAt": "2026-12-24T23:58:56.760Z",
+      "title": "AI Agents Need a Permission Slip. Who's Signing It?"
+    },
+    {
+      "id": "u_be8c95ed",
+      "sentAt": "2026-12-24T23:58:56.760Z",
+      "title": "Show HN: AI Agents Rank SaaS Companies"
+    },
+    {
+      "id": "u_83020018",
+      "sentAt": "2026-12-24T23:58:56.760Z",
+      "title": "AI agents look a lot like malware [video]"
+    },
+    {
+      "id": "u_8dfe22df",
+      "sentAt": "2026-12-24T23:58:56.760Z",
+      "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations"
+    },
+    {
+      "id": "u_5641bcf8",
+      "sentAt": "2026-12-24T23:58:56.760Z",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents"
+    },
     {
       "id": "u_cb0b0d60",
       "sentAt": "2026-12-24T19:51:30.298Z",
@@ -4975,31 +5000,6 @@
       "id": "u_b2d3da2b",
       "sentAt": "2026-10-19T23:26:43.463Z",
       "title": "Microsoft targets the ‘agentic insider’ with new controls for rogue AI agents"
-    },
-    {
-      "id": "u_8ef6f400",
-      "sentAt": "2026-10-19T23:26:43.463Z",
-      "title": "Nvidia, Dell back $200M round for AI model developer doubleAI"
-    },
-    {
-      "id": "u_9027fec9",
-      "sentAt": "2026-10-19T23:26:43.463Z",
-      "title": "Embedded AI evaluators won’t be an easy solution, Hugging Face’s policy chief says"
-    },
-    {
-      "id": "u_2c6d0e91",
-      "sentAt": "2026-10-19T23:26:43.463Z",
-      "title": "Cognizant puts 18,000 staff behind Google’s Gemini in AI agent push - The Next Web"
-    },
-    {
-      "id": "u_8792af54",
-      "sentAt": "2026-10-19T23:26:43.463Z",
-      "title": "MiniMax launches M3.1 Flash model, says it cuts AI agent costs by 70%"
-    },
-    {
-      "id": "u_604bece0",
-      "sentAt": "2026-10-19T19:42:36.002Z",
-      "title": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts"
     }
   ]
 }
