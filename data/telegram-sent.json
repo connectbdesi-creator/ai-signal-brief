@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-23T22:40:58.798Z",
+  "updatedAt": "2026-12-24T05:24:02.999Z",
   "entries": [
+    {
+      "id": "u_90ce2cd3",
+      "sentAt": "2026-12-24T05:24:02.999Z",
+      "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria"
+    },
+    {
+      "id": "u_d9166665",
+      "sentAt": "2026-12-24T05:24:02.999Z",
+      "title": "OpenAI’s Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans - New York Post"
+    },
+    {
+      "id": "u_2295fb57",
+      "sentAt": "2026-12-24T05:24:02.999Z",
+      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched"
+    },
+    {
+      "id": "u_4b4902f4",
+      "sentAt": "2026-12-24T05:24:02.999Z",
+      "title": "Using Pickle Reminded Me of How Toss Grew."
+    },
+    {
+      "id": "u_93fa915b",
+      "sentAt": "2026-12-24T05:24:02.999Z",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
+    },
     {
       "id": "u_72bd348e",
       "sentAt": "2026-12-23T22:40:58.798Z",
@@ -4975,31 +5000,6 @@
       "id": "u_5142574a",
       "sentAt": "2026-10-19T04:27:17.144Z",
       "title": "Cursor Probed Whether Customer Data Reached SpaceX Training"
-    },
-    {
-      "id": "u_53dd858a",
-      "sentAt": "2026-10-19T04:27:17.144Z",
-      "title": "When is a large language model a good calibration agent? Physics-labeled prompting for budgeted engineering simulator calibration"
-    },
-    {
-      "id": "u_b9b5b44c",
-      "sentAt": "2026-10-19T04:27:17.144Z",
-      "title": "Rank Measures of Fine-Tuning Updates Need a Noise Baseline"
-    },
-    {
-      "id": "u_eaf70892",
-      "sentAt": "2026-10-19T04:27:17.144Z",
-      "title": "Sparse Autoencoders Can Induce Local Geometry for Mitigating Catastrophic Forgetting"
-    },
-    {
-      "id": "u_568e0230",
-      "sentAt": "2026-10-19T04:27:17.144Z",
-      "title": "Operon: Incremental Construction of Ragged Data via Named Dimensions"
-    },
-    {
-      "id": "u_6798adf6",
-      "sentAt": "2026-10-18T23:59:29.262Z",
-      "title": "Little Sweet Room Challenge | Strata Fork | Qwen 3.8 FN NVFP4 | DeepSeek Harness"
     }
   ]
 }
