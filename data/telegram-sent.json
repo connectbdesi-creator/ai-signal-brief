@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-24T23:58:56.760Z",
+  "updatedAt": "2026-12-25T05:43:32.014Z",
   "entries": [
+    {
+      "id": "u_72795399",
+      "sentAt": "2026-12-25T05:43:32.014Z",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents - Al Jazeera"
+    },
+    {
+      "id": "u_d3f9544",
+      "sentAt": "2026-12-25T05:43:32.014Z",
+      "title": "Employee action prompted experimental AI agents to pursue own goals: OpenAI - Business Standard"
+    },
+    {
+      "id": "u_c94e32f3",
+      "sentAt": "2026-12-25T05:43:32.014Z",
+      "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design"
+    },
+    {
+      "id": "u_6ad9f840",
+      "sentAt": "2026-12-25T05:43:32.014Z",
+      "title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards"
+    },
+    {
+      "id": "u_1f7e6a01",
+      "sentAt": "2026-12-25T05:43:32.014Z",
+      "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it"
+    },
     {
       "id": "u_1e1b1429",
       "sentAt": "2026-12-24T23:58:56.760Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f1326626",
       "sentAt": "2026-10-20T04:02:56.934Z",
       "title": "v1.107.0-rc.2"
-    },
-    {
-      "id": "u_54aac01a",
-      "sentAt": "2026-10-20T04:02:56.934Z",
-      "title": "AI method posts higher scores when correcting flawed reasoning"
-    },
-    {
-      "id": "u_d6cf71e6",
-      "sentAt": "2026-10-20T04:02:56.934Z",
-      "title": "v1.104.4"
-    },
-    {
-      "id": "u_8185ca5c",
-      "sentAt": "2026-10-20T04:02:56.934Z",
-      "title": "Dream Labs raises $90M to help build more intelligent robots with simple video feeds"
-    },
-    {
-      "id": "u_9a83da3b",
-      "sentAt": "2026-10-20T04:02:56.934Z",
-      "title": "Trump administration orders ban on DeepSeek in federal agencies"
-    },
-    {
-      "id": "u_b2d3da2b",
-      "sentAt": "2026-10-19T23:26:43.463Z",
-      "title": "Microsoft targets the ‘agentic insider’ with new controls for rogue AI agents"
     }
   ]
 }
