@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-25T05:43:32.014Z",
+  "updatedAt": "2026-12-25T13:18:39.742Z",
   "entries": [
+    {
+      "id": "u_11dbc872",
+      "sentAt": "2026-12-25T13:18:39.742Z",
+      "title": "Did Claude Opus Delete Research Data? What Is Known"
+    },
+    {
+      "id": "u_53f1ea42",
+      "sentAt": "2026-12-25T13:18:39.742Z",
+      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts"
+    },
+    {
+      "id": "u_6f386fce",
+      "sentAt": "2026-12-25T13:18:39.742Z",
+      "title": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years - The Globe and Mail"
+    },
+    {
+      "id": "u_72ddc3bf",
+      "sentAt": "2026-12-25T13:18:39.742Z",
+      "title": "A second agent to watch the first: DeepMind presents real-time safety supervision"
+    },
+    {
+      "id": "u_93dcd68d",
+      "sentAt": "2026-12-25T13:18:39.742Z",
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents"
+    },
     {
       "id": "u_72795399",
       "sentAt": "2026-12-25T05:43:32.014Z",
@@ -4975,31 +5000,6 @@
       "id": "u_d868b4",
       "sentAt": "2026-10-20T11:07:57.885Z",
       "title": "I built an open-source unit-record memory engine based on 1959 IBM punched cards to stop 100k-token context replay choking [Short Promo + Live Web Demo] [P]"
-    },
-    {
-      "id": "u_10e2c02f",
-      "sentAt": "2026-10-20T11:07:57.885Z",
-      "title": "UK finance watchdog wants firms to report AI failures and close calls"
-    },
-    {
-      "id": "u_96acd84e",
-      "sentAt": "2026-10-20T11:07:57.885Z",
-      "title": "AI takes on great experiment in self-rule"
-    },
-    {
-      "id": "u_f64fbcfb",
-      "sentAt": "2026-10-20T11:07:57.885Z",
-      "title": "Rice trial finds slow-release nitrogen lifts yields and energy efficiency"
-    },
-    {
-      "id": "u_ec1767a3",
-      "sentAt": "2026-10-20T11:07:57.885Z",
-      "title": "b11753"
-    },
-    {
-      "id": "u_f1326626",
-      "sentAt": "2026-10-20T04:02:56.934Z",
-      "title": "v1.107.0-rc.2"
     }
   ]
 }
