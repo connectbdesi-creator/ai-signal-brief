@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-25T13:18:39.742Z",
+  "updatedAt": "2026-12-25T19:38:20.704Z",
   "entries": [
+    {
+      "id": "u_56af4370",
+      "sentAt": "2026-12-25T19:38:20.704Z",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use"
+    },
+    {
+      "id": "u_19f536ba",
+      "sentAt": "2026-12-25T19:38:20.704Z",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes"
+    },
+    {
+      "id": "u_cfcf1442",
+      "sentAt": "2026-12-25T19:38:20.704Z",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes"
+    },
+    {
+      "id": "u_68c0d29",
+      "sentAt": "2026-12-25T19:38:20.704Z",
+      "title": "Ask HN: What would make you participate in an AI-at-home?"
+    },
+    {
+      "id": "u_e0360d90",
+      "sentAt": "2026-12-25T19:38:20.704Z",
+      "title": "NoteAI – Checklist tool for your AI agents"
+    },
     {
       "id": "u_11dbc872",
       "sentAt": "2026-12-25T13:18:39.742Z",
@@ -4975,31 +5000,6 @@
       "id": "u_a246d988",
       "sentAt": "2026-10-20T16:33:16.310Z",
       "title": "Securing AI agent identity with X.509 PKI on AWS"
-    },
-    {
-      "id": "u_69072e2",
-      "sentAt": "2026-10-20T16:33:16.310Z",
-      "title": "Celigo launches MCP tool management for enterprise AI assistants and agent access"
-    },
-    {
-      "id": "u_472f07a3",
-      "sentAt": "2026-10-20T16:33:16.310Z",
-      "title": "Build a semantic layer for agentic AI on AWS with AtScale and Amazon Bedrock AgentCore"
-    },
-    {
-      "id": "u_4f662bc",
-      "sentAt": "2026-10-20T16:33:16.310Z",
-      "title": "Could this be a Deep Blue moment for the cryptic crossword?"
-    },
-    {
-      "id": "u_435b85c2",
-      "sentAt": "2026-10-20T16:33:16.310Z",
-      "title": "The manosphere stars who helped Trump win are losing their shine"
-    },
-    {
-      "id": "u_d868b4",
-      "sentAt": "2026-10-20T11:07:57.885Z",
-      "title": "I built an open-source unit-record memory engine based on 1959 IBM punched cards to stop 100k-token context replay choking [Short Promo + Live Web Demo] [P]"
     }
   ]
 }
