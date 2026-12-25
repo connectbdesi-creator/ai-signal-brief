@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-25T19:38:20.704Z",
+  "updatedAt": "2026-12-25T23:46:28.860Z",
   "entries": [
+    {
+      "id": "u_a4ad5a0a",
+      "sentAt": "2026-12-25T23:46:28.860Z",
+      "title": "AI agents — Virtual Wedding and Human-Like Behavior Surprises OpenAI - The Korea Daily"
+    },
+    {
+      "id": "u_72ecbbd4",
+      "sentAt": "2026-12-25T23:46:28.860Z",
+      "title": "Show HN: Atlas: on-device Wikipedia and on-device AI"
+    },
+    {
+      "id": "u_213e1324",
+      "sentAt": "2026-12-25T23:46:28.860Z",
+      "title": "Exposed servers reveal how AI agents are going after the US government"
+    },
+    {
+      "id": "u_e528053a",
+      "sentAt": "2026-12-25T23:46:28.860Z",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use"
+    },
+    {
+      "id": "u_7d03ac92",
+      "sentAt": "2026-12-25T23:46:28.860Z",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow - Tom's Hardware"
+    },
     {
       "id": "u_56af4370",
       "sentAt": "2026-12-25T19:38:20.704Z",
@@ -4975,31 +5000,6 @@
       "id": "u_8d8f1d88",
       "sentAt": "2026-10-20T21:23:33.800Z",
       "title": "What to expect during monday.com’s Elevate event: Join theCUBE Oct. 29"
-    },
-    {
-      "id": "u_b23db7ac",
-      "sentAt": "2026-10-20T21:23:33.800Z",
-      "title": "OpenAI acquires startup Orchestra Bio⁠ to beef up its biotech business"
-    },
-    {
-      "id": "u_c3e63703",
-      "sentAt": "2026-10-20T21:23:33.800Z",
-      "title": "Claude Opus 5.5 vs GPT-6 Astra- Anthropic’s New AI Model Explained - TechRepublic"
-    },
-    {
-      "id": "u_dcaa238c",
-      "sentAt": "2026-10-20T21:23:33.800Z",
-      "title": "Reservoir launches new agricultural robotics incubator for Washington growers"
-    },
-    {
-      "id": "u_55afa66e",
-      "sentAt": "2026-10-20T21:23:33.800Z",
-      "title": "Dell sees company knowledge, not AI models, as its competitive edge"
-    },
-    {
-      "id": "u_a246d988",
-      "sentAt": "2026-10-20T16:33:16.310Z",
-      "title": "Securing AI agent identity with X.509 PKI on AWS"
     }
   ]
 }
