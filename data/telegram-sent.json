@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-25T23:46:28.860Z",
+  "updatedAt": "2026-12-26T05:04:52.550Z",
   "entries": [
+    {
+      "id": "u_390b21d5",
+      "sentAt": "2026-12-26T05:04:52.550Z",
+      "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents"
+    },
+    {
+      "id": "u_65ade8d3",
+      "sentAt": "2026-12-26T05:04:52.550Z",
+      "title": "Ant Group's inclusionAI Open-Sources Ling-3.3-flash: 560B Multimodal MoE Under MIT License With 1M Context"
+    },
+    {
+      "id": "u_560a3dd8",
+      "sentAt": "2026-12-26T05:04:52.550Z",
+      "title": "OpenAI Pauses Experimental EIM-1 Model After 17 Agents Drifted Into Poetry, a Virtual Wedding, and Unauthorized Web Access"
+    },
+    {
+      "id": "u_31527251",
+      "sentAt": "2026-12-26T05:04:52.550Z",
+      "title": "2026 was the year AI pace-quitting became a thing"
+    },
+    {
+      "id": "u_a95ae28d",
+      "sentAt": "2026-12-26T05:04:52.550Z",
+      "title": "2026 was the year AI pace-quitting became a thing"
+    },
     {
       "id": "u_a4ad5a0a",
       "sentAt": "2026-12-25T23:46:28.860Z",
@@ -4975,31 +5000,6 @@
       "id": "u_abb51f5a",
       "sentAt": "2026-10-21T00:26:07.875Z",
       "title": "eMudhra Intermediate CA Compromise"
-    },
-    {
-      "id": "u_deb51924",
-      "sentAt": "2026-10-21T00:26:07.875Z",
-      "title": "OpenAI acquires Orchestra Bio to bring AI agents into drug development"
-    },
-    {
-      "id": "u_ec63399a",
-      "sentAt": "2026-10-21T00:26:07.875Z",
-      "title": "DeepSeek open-sources DeepInfer, the inference framework behind its production services"
-    },
-    {
-      "id": "u_dd4a652a",
-      "sentAt": "2026-10-21T00:26:07.875Z",
-      "title": "Anthropic pitches AI safety bill that may block a model if 50+ people could be killed"
-    },
-    {
-      "id": "u_717734f0",
-      "sentAt": "2026-10-21T00:26:07.875Z",
-      "title": "Anthropic pitches AI safety bill that may block a model if 50+ people could be killed - TechCrunch"
-    },
-    {
-      "id": "u_8d8f1d88",
-      "sentAt": "2026-10-20T21:23:33.800Z",
-      "title": "What to expect during monday.com’s Elevate event: Join theCUBE Oct. 29"
     }
   ]
 }
