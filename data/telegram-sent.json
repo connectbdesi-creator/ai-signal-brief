@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-26T05:04:52.550Z",
+  "updatedAt": "2026-12-26T12:38:53.468Z",
   "entries": [
+    {
+      "id": "u_2288febd",
+      "sentAt": "2026-12-26T12:38:53.468Z",
+      "title": "Americans are arming up for an uncertain 2027"
+    },
+    {
+      "id": "u_86e8e413",
+      "sentAt": "2026-12-26T12:38:53.468Z",
+      "title": "Workers don't want to be AI's fall guy"
+    },
+    {
+      "id": "u_2760fe4a",
+      "sentAt": "2026-12-26T12:38:53.468Z",
+      "title": "Three years after the launch of BgGPT, INSAIT presents Bulgarian adoption figures that still require independent confirmation"
+    },
+    {
+      "id": "u_126dfadf",
+      "sentAt": "2026-12-26T12:38:53.468Z",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use"
+    },
+    {
+      "id": "u_b9e5d84a",
+      "sentAt": "2026-12-26T12:38:53.468Z",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all"
+    },
     {
       "id": "u_390b21d5",
       "sentAt": "2026-12-26T05:04:52.550Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f6f4c113",
       "sentAt": "2026-10-21T07:16:08.378Z",
       "title": "humans& Ampersand: A Model Trained to Know When to Speak"
-    },
-    {
-      "id": "u_ba6e2d65",
-      "sentAt": "2026-10-21T07:16:08.378Z",
-      "title": "Best AI Content Creators: 8 Tools Ranked"
-    },
-    {
-      "id": "u_68c41135",
-      "sentAt": "2026-10-21T07:16:08.378Z",
-      "title": "Mistral AI Releases Voxtral 3: Speech-to-Text, TTS and a Voice Agent SDK"
-    },
-    {
-      "id": "u_5f2dc5c",
-      "sentAt": "2026-10-21T07:16:08.378Z",
-      "title": "v1.104.5"
-    },
-    {
-      "id": "u_6c54d7f3",
-      "sentAt": "2026-10-21T07:16:08.378Z",
-      "title": "AI for the Fortune 2000: How Tenex Builds an AI-Native SDLC — Alex Lieberman & CJ Hess"
-    },
-    {
-      "id": "u_abb51f5a",
-      "sentAt": "2026-10-21T00:26:07.875Z",
-      "title": "eMudhra Intermediate CA Compromise"
     }
   ]
 }
