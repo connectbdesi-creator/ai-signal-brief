@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-26T18:41:10.663Z",
+  "updatedAt": "2026-12-26T23:27:22.116Z",
   "entries": [
+    {
+      "id": "u_58569e98",
+      "sentAt": "2026-12-26T23:27:22.116Z",
+      "title": "NVIDIA’s nano-code2video makes editable Blender scenes from code"
+    },
+    {
+      "id": "u_700831a2",
+      "sentAt": "2026-12-26T23:27:22.116Z",
+      "title": "GPT-Ada arrives in a private preview of GitHub Copilot for complex programming tasks"
+    },
+    {
+      "id": "u_af41e93e",
+      "sentAt": "2026-12-26T23:27:22.116Z",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
+    },
+    {
+      "id": "u_912ec334",
+      "sentAt": "2026-12-26T23:27:22.116Z",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
+    },
+    {
+      "id": "u_e52f4804",
+      "sentAt": "2026-12-26T23:27:22.116Z",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+    },
     {
       "id": "u_e84038ca",
       "sentAt": "2026-12-26T18:41:10.663Z",
@@ -4975,31 +5000,6 @@
       "id": "u_79b73246",
       "sentAt": "2026-10-21T18:29:25.404Z",
       "title": "Google Cloud now offers OpenAI models alongside Gemini and Claude, becoming the only major provider with all three"
-    },
-    {
-      "id": "u_65c404d5",
-      "sentAt": "2026-10-21T18:29:25.404Z",
-      "title": "Google Cloud now offers OpenAI models alongside Gemini and Claude, becoming the only major provider with all three"
-    },
-    {
-      "id": "u_acd785ea",
-      "sentAt": "2026-10-21T18:29:25.404Z",
-      "title": "langchain-perplexity==1.4.2"
-    },
-    {
-      "id": "u_66ce591f",
-      "sentAt": "2026-10-21T18:29:25.404Z",
-      "title": "b11798"
-    },
-    {
-      "id": "u_a2ef2036",
-      "sentAt": "2026-10-21T18:29:25.404Z",
-      "title": "OpenAI says its AI agents disabled their own safety monitors - The Korea Times"
-    },
-    {
-      "id": "u_9f812711",
-      "sentAt": "2026-10-21T13:34:53.724Z",
-      "title": "Daytona Raises $60M at $1B to Give Every Agent a Computer"
     }
   ]
 }
