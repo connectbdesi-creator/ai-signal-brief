@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-27T04:53:29.301Z",
+  "updatedAt": "2026-12-27T12:51:33.495Z",
   "entries": [
+    {
+      "id": "u_6f020e2a",
+      "sentAt": "2026-12-27T12:51:33.495Z",
+      "title": "Why Buy an App If AI Can Build It for You?"
+    },
+    {
+      "id": "u_68d07f29",
+      "sentAt": "2026-12-27T12:51:33.495Z",
+      "title": "Claude Opus silently removed protein sequences: excessive caution becomes a data problem"
+    },
+    {
+      "id": "u_a1066e7c",
+      "sentAt": "2026-12-27T12:51:33.495Z",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model"
+    },
+    {
+      "id": "u_643f39c7",
+      "sentAt": "2026-12-27T12:51:33.495Z",
+      "title": "Ask HN: Do you have a favorite AI model for programming? Why?"
+    },
+    {
+      "id": "u_385feba6",
+      "sentAt": "2026-12-27T12:51:33.495Z",
+      "title": "Grok 4.8 Artificial Analysis scores revealed before launch - TestingCatalog AI News"
+    },
     {
       "id": "u_4664c4dd",
       "sentAt": "2026-12-27T04:53:29.301Z",
@@ -4975,31 +5000,6 @@
       "id": "u_aa741aed",
       "sentAt": "2026-10-22T03:52:32.671Z",
       "title": "Recursive Flint: 40B Local Coding Model, Specs and Scores"
-    },
-    {
-      "id": "u_c5e5902e",
-      "sentAt": "2026-10-22T03:52:32.671Z",
-      "title": "Anthropic unveils Claude Duet AI agent app - ET CIO"
-    },
-    {
-      "id": "u_ae90ddef",
-      "sentAt": "2026-10-22T03:52:32.671Z",
-      "title": "b11804"
-    },
-    {
-      "id": "u_526499e1",
-      "sentAt": "2026-10-22T03:52:32.671Z",
-      "title": "New Initiative launches to Expand STEM and AI Education - USBE and Information Technology"
-    },
-    {
-      "id": "u_7b32af91",
-      "sentAt": "2026-10-22T03:52:32.671Z",
-      "title": "OpenAI to make its most advanced AI models available in Google Cloud"
-    },
-    {
-      "id": "u_f617d763",
-      "sentAt": "2026-10-21T23:04:18.019Z",
-      "title": "b11803"
     }
   ]
 }
