@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-27T18:44:48.634Z",
+  "updatedAt": "2026-12-27T23:33:05.240Z",
   "entries": [
+    {
+      "id": "u_f4f501b4",
+      "sentAt": "2026-12-27T23:33:05.240Z",
+      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography"
+    },
+    {
+      "id": "u_d274c200",
+      "sentAt": "2026-12-27T23:33:05.240Z",
+      "title": "OpenResearchFlow turns the course of an investigation into a reviewable graph"
+    },
+    {
+      "id": "u_27e72989",
+      "sentAt": "2026-12-27T23:33:05.240Z",
+      "title": "Altman proposes a federal agency to oversee the most advanced AI systems and set capability limits"
+    },
+    {
+      "id": "u_624e3315",
+      "sentAt": "2026-12-27T23:33:05.240Z",
+      "title": "Mistral Discovery Launches as Open AI Science Research Team"
+    },
+    {
+      "id": "u_52d122e7",
+      "sentAt": "2026-12-27T23:33:05.240Z",
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026"
+    },
     {
       "id": "u_8e65aa7c",
       "sentAt": "2026-12-27T18:44:48.634Z",
@@ -4975,31 +5000,6 @@
       "id": "u_4fcd2042",
       "sentAt": "2026-10-22T14:55:56.566Z",
       "title": "Bill Gates says to prepare for 20 years of ‘tumultuous’ AI disruption"
-    },
-    {
-      "id": "u_21086682",
-      "sentAt": "2026-10-22T14:55:56.566Z",
-      "title": "Claude Duet app is Anthropic’s bet on agents"
-    },
-    {
-      "id": "u_eebe734b",
-      "sentAt": "2026-10-22T14:55:56.566Z",
-      "title": "DeepSeek reportedly raises $15B days after US restrictions"
-    },
-    {
-      "id": "u_2983e9e1",
-      "sentAt": "2026-10-22T14:55:56.566Z",
-      "title": "Thomson Reuters folds AI into its professional tax and audit software"
-    },
-    {
-      "id": "u_778a58da",
-      "sentAt": "2026-10-22T14:55:56.566Z",
-      "title": "Ai2 releases OlmoEarth v1.3 state-of-the-art AI-ready satellite embeddings for the whole planet"
-    },
-    {
-      "id": "u_e0ed095e",
-      "sentAt": "2026-10-22T09:15:53.878Z",
-      "title": "DeepSeek Raises $15 Billion: What Is Reported, What Isn't"
     }
   ]
 }
