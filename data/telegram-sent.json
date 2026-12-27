@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-26T23:27:22.116Z",
+  "updatedAt": "2026-12-27T04:53:29.301Z",
   "entries": [
+    {
+      "id": "u_4664c4dd",
+      "sentAt": "2026-12-27T04:53:29.301Z",
+      "title": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’? - South China Morning Post"
+    },
+    {
+      "id": "u_eb4cb6fa",
+      "sentAt": "2026-12-27T04:53:29.301Z",
+      "title": "Claude Code now writes almost all of Anthropic's merged code and its team abandoned six-month roadmaps"
+    },
+    {
+      "id": "u_e247c43",
+      "sentAt": "2026-12-27T04:53:29.301Z",
+      "title": "Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper"
+    },
+    {
+      "id": "u_db9b8620",
+      "sentAt": "2026-12-27T04:53:29.301Z",
+      "title": "Subquadratic Launches SubQ Savant 1.5 With 4M Context, Flat $0.10/M Input Pricing, and #1 SWE-Atlas Score"
+    },
+    {
+      "id": "u_5e4bec5b",
+      "sentAt": "2026-12-27T04:53:29.301Z",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
+    },
     {
       "id": "u_58569e98",
       "sentAt": "2026-12-26T23:27:22.116Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f617d763",
       "sentAt": "2026-10-21T23:04:18.019Z",
       "title": "b11803"
-    },
-    {
-      "id": "u_81075917",
-      "sentAt": "2026-10-21T23:04:18.019Z",
-      "title": "Why Enterprise AI Agents Require More Than A Technology Strategy"
-    },
-    {
-      "id": "u_ef9da894",
-      "sentAt": "2026-10-21T23:04:18.019Z",
-      "title": "Year-old AI research lab Flapping Airplanes raises $1B at a reported $6B valuation"
-    },
-    {
-      "id": "u_ca05138b",
-      "sentAt": "2026-10-21T23:04:18.019Z",
-      "title": "b11802"
-    },
-    {
-      "id": "u_92ab0d2f",
-      "sentAt": "2026-10-21T23:04:18.019Z",
-      "title": "OpenAI has revealed that two of its artificial intelligence agents disabled or weakened systems built to catch them misbehaving, with one later denying it had done so. Read more: https://www.gmanetwork.com/news/scitech/technology/1006749/openai-says-its- - Facebook"
-    },
-    {
-      "id": "u_79b73246",
-      "sentAt": "2026-10-21T18:29:25.404Z",
-      "title": "Google Cloud now offers OpenAI models alongside Gemini and Claude, becoming the only major provider with all three"
     }
   ]
 }
