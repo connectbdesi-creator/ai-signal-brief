@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-27T12:51:33.495Z",
+  "updatedAt": "2026-12-27T18:44:48.634Z",
   "entries": [
+    {
+      "id": "u_8e65aa7c",
+      "sentAt": "2026-12-27T18:44:48.634Z",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption"
+    },
+    {
+      "id": "u_73f62e6c",
+      "sentAt": "2026-12-27T18:44:48.634Z",
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ"
+    },
+    {
+      "id": "u_646859ba",
+      "sentAt": "2026-12-27T18:44:48.634Z",
+      "title": "AI agent swarm and a terminated 18-year family YouTube archive"
+    },
+    {
+      "id": "u_31ccbc36",
+      "sentAt": "2026-12-27T18:44:48.634Z",
+      "title": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia"
+    },
+    {
+      "id": "u_161b4a47",
+      "sentAt": "2026-12-27T18:44:48.634Z",
+      "title": "Britain’s safeguards against AI attacks are too weak | Letters"
+    },
     {
       "id": "u_6f020e2a",
       "sentAt": "2026-12-27T12:51:33.495Z",
@@ -4975,31 +5000,6 @@
       "id": "u_e0ed095e",
       "sentAt": "2026-10-22T09:15:53.878Z",
       "title": "DeepSeek Raises $15 Billion: What Is Reported, What Isn't"
-    },
-    {
-      "id": "u_25c30c16",
-      "sentAt": "2026-10-22T09:15:53.878Z",
-      "title": "Scoop: Unvetted AI agents are accessing U.S. bank accounts"
-    },
-    {
-      "id": "u_50da24a1",
-      "sentAt": "2026-10-22T09:15:53.878Z",
-      "title": "Anthropic takes on Grok Bot, Meta's Muse, and OpenAI's Dots with its always-on agent \"Claude Duet\""
-    },
-    {
-      "id": "u_38df4f51",
-      "sentAt": "2026-10-22T09:15:53.878Z",
-      "title": "Anthropic takes on Grok Bot, Meta's Muse, and OpenAI's Dots with its always-on agent \"Claude Duet\""
-    },
-    {
-      "id": "u_24c49d6b",
-      "sentAt": "2026-10-22T09:15:53.878Z",
-      "title": "b11812"
-    },
-    {
-      "id": "u_aa741aed",
-      "sentAt": "2026-10-22T03:52:32.671Z",
-      "title": "Recursive Flint: 40B Local Coding Model, Specs and Scores"
     }
   ]
 }
