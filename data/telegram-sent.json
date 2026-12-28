@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-27T23:33:05.240Z",
+  "updatedAt": "2026-12-28T05:21:06.279Z",
   "entries": [
+    {
+      "id": "u_4374d13",
+      "sentAt": "2026-12-28T05:21:06.279Z",
+      "title": "Pac-Man as a laboratory for separating agent improvement from repair of its execution system"
+    },
+    {
+      "id": "u_ef9b7e8d",
+      "sentAt": "2026-12-28T05:21:06.279Z",
+      "title": "Ask HN: Is there a GPL for AI training data?"
+    },
+    {
+      "id": "u_66b1526",
+      "sentAt": "2026-12-28T05:21:06.279Z",
+      "title": "TBS proposes learning reusable skills from AI agent executions"
+    },
+    {
+      "id": "u_3ec24f38",
+      "sentAt": "2026-12-28T05:21:06.279Z",
+      "title": "Google restricts Gemini AI models to prevent misuse in breaking internet encryption - Firstpost"
+    },
+    {
+      "id": "u_5c4f7488",
+      "sentAt": "2026-12-28T05:21:06.279Z",
+      "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?"
+    },
     {
       "id": "u_f4f501b4",
       "sentAt": "2026-12-27T23:33:05.240Z",
@@ -4975,31 +5000,6 @@
       "id": "u_e227ea2f",
       "sentAt": "2026-10-22T19:49:45.155Z",
       "title": "b11827"
-    },
-    {
-      "id": "u_8e2ea0f9",
-      "sentAt": "2026-10-22T19:49:45.155Z",
-      "title": "Cadence Announces Sovereign AI Cloud For Chip Design"
-    },
-    {
-      "id": "u_a1be5ab2",
-      "sentAt": "2026-10-22T19:49:45.155Z",
-      "title": "1Password launches a way for AI agents to log in on your behalf without seeing your password"
-    },
-    {
-      "id": "u_703f5783",
-      "sentAt": "2026-10-22T19:49:45.155Z",
-      "title": "b11826"
-    },
-    {
-      "id": "u_9d2e17ea",
-      "sentAt": "2026-10-22T19:49:45.155Z",
-      "title": "Canva releases its first image generation model"
-    },
-    {
-      "id": "u_4fcd2042",
-      "sentAt": "2026-10-22T14:55:56.566Z",
-      "title": "Bill Gates says to prepare for 20 years of ‘tumultuous’ AI disruption"
     }
   ]
 }
