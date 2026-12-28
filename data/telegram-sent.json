@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-28T05:21:06.279Z",
+  "updatedAt": "2026-12-28T15:53:07.372Z",
   "entries": [
+    {
+      "id": "u_1ae8e9d1",
+      "sentAt": "2026-12-28T15:53:07.372Z",
+      "title": "Your AI Co-Founder Needs A Harness, Not A Better Model"
+    },
+    {
+      "id": "u_8ba7c941",
+      "sentAt": "2026-12-28T15:53:07.372Z",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them"
+    },
+    {
+      "id": "u_866f8416",
+      "sentAt": "2026-12-28T15:53:07.372Z",
+      "title": "Anthropic Alienates Safety Researchers with Latest Blocks"
+    },
+    {
+      "id": "u_111594b0",
+      "sentAt": "2026-12-28T15:53:07.372Z",
+      "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price"
+    },
+    {
+      "id": "u_21ac680d",
+      "sentAt": "2026-12-28T15:53:07.372Z",
+      "title": "Veda: The First AI Native Operating System Released v0.2.0"
+    },
     {
       "id": "u_4374d13",
       "sentAt": "2026-12-28T05:21:06.279Z",
@@ -4975,31 +5000,6 @@
       "id": "u_d30f59ff",
       "sentAt": "2026-10-22T23:03:10.411Z",
       "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox"
-    },
-    {
-      "id": "u_da6d1796",
-      "sentAt": "2026-10-22T23:03:10.411Z",
-      "title": "OpenAI working on new $30B raise at $1.25T valuation ahead of IPO"
-    },
-    {
-      "id": "u_ae17af8d",
-      "sentAt": "2026-10-22T23:03:10.411Z",
-      "title": "Ex-OpenAI science chief Kevin Weil launches Warp Sciences with $215M for drug chemistry"
-    },
-    {
-      "id": "u_2099bdfd",
-      "sentAt": "2026-10-22T23:03:10.411Z",
-      "title": "Gartner’s Top 10 Strategic Technology Trends For 2027"
-    },
-    {
-      "id": "u_eae11bf6",
-      "sentAt": "2026-10-22T23:03:10.411Z",
-      "title": "Google Cloud launches Anthropic-managed Claude option - Breakingthenews.net"
-    },
-    {
-      "id": "u_e227ea2f",
-      "sentAt": "2026-10-22T19:49:45.155Z",
-      "title": "b11827"
     }
   ]
 }
