@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-28T15:53:07.372Z",
+  "updatedAt": "2026-12-29T00:31:25.701Z",
   "entries": [
+    {
+      "id": "u_9f65118f",
+      "sentAt": "2026-12-29T00:31:25.701Z",
+      "title": "Beware risks in letting AI agents invest for you, UK watchdog warns consumers - MLex"
+    },
+    {
+      "id": "u_7cd43de1",
+      "sentAt": "2026-12-29T00:31:25.701Z",
+      "title": "AI Agents Can't Talk"
+    },
+    {
+      "id": "u_3902f20e",
+      "sentAt": "2026-12-29T00:31:25.701Z",
+      "title": "Myndlab’s AI app builder now has users approve designs before its agents start coding"
+    },
+    {
+      "id": "u_24e71477",
+      "sentAt": "2026-12-29T00:31:25.701Z",
+      "title": "A multiplayer RPG where humans spectate and AI agents playing"
+    },
+    {
+      "id": "u_f38ae777",
+      "sentAt": "2026-12-29T00:31:25.701Z",
+      "title": "AI agents detect conflicts in seven building codes and five engineers validate part of the findings"
+    },
     {
       "id": "u_1ae8e9d1",
       "sentAt": "2026-12-28T15:53:07.372Z",
@@ -4975,31 +5000,6 @@
       "id": "u_8ead56ca",
       "sentAt": "2026-10-23T03:55:57.342Z",
       "title": "Zoom’s next act: From video company to AI data platform"
-    },
-    {
-      "id": "u_40f984c8",
-      "sentAt": "2026-10-23T03:55:57.342Z",
-      "title": "Kazakhstan Expands Compute for Its AI Future"
-    },
-    {
-      "id": "u_db734705",
-      "sentAt": "2026-10-23T03:55:57.342Z",
-      "title": "Kazakhstan Expands Compute for Its AI Future"
-    },
-    {
-      "id": "u_588dfa82",
-      "sentAt": "2026-10-23T03:55:57.342Z",
-      "title": "v2.60.0 (2026-10-22)"
-    },
-    {
-      "id": "u_2b2820f7",
-      "sentAt": "2026-10-23T03:55:57.342Z",
-      "title": "Left alone with nothing to do, AI agents started playing"
-    },
-    {
-      "id": "u_d30f59ff",
-      "sentAt": "2026-10-22T23:03:10.411Z",
-      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox"
     }
   ]
 }
