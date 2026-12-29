@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-29T00:31:25.701Z",
+  "updatedAt": "2026-12-29T09:15:29.396Z",
   "entries": [
+    {
+      "id": "u_d319acf1",
+      "sentAt": "2026-12-29T09:15:29.396Z",
+      "title": "AI Agent Security in the Cloud Layer: Credentials, Audit"
+    },
+    {
+      "id": "u_65c9bf88",
+      "sentAt": "2026-12-29T09:15:29.396Z",
+      "title": "AI and the Pipeline of Experts"
+    },
+    {
+      "id": "u_dcb8aec4",
+      "sentAt": "2026-12-29T09:15:29.396Z",
+      "title": "UK watchdog warns against sharing bank details with AI agents - clb.org.hk"
+    },
+    {
+      "id": "u_92c129cb",
+      "sentAt": "2026-12-29T09:15:29.396Z",
+      "title": "Show HN: Relay - Route each AI agent task to the right model"
+    },
+    {
+      "id": "u_c90c3059",
+      "sentAt": "2026-12-29T09:15:29.396Z",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion"
+    },
     {
       "id": "u_9f65118f",
       "sentAt": "2026-12-29T00:31:25.701Z",
@@ -4975,31 +5000,6 @@
       "id": "u_d2163885",
       "sentAt": "2026-10-23T09:12:13.806Z",
       "title": "Coding Agent Index v2.0: Claude Opus 5.5 Leads at 61.7"
-    },
-    {
-      "id": "u_761c16b",
-      "sentAt": "2026-10-23T09:12:13.806Z",
-      "title": "b11836"
-    },
-    {
-      "id": "u_a53f5123",
-      "sentAt": "2026-10-23T09:12:13.806Z",
-      "title": "b11835"
-    },
-    {
-      "id": "u_c37d2764",
-      "sentAt": "2026-10-23T09:12:13.806Z",
-      "title": "Vendor-affiliated AI agent tech gets adopted by friendly, funded foundation"
-    },
-    {
-      "id": "u_e361bc40",
-      "sentAt": "2026-10-23T09:12:13.806Z",
-      "title": "Google Cloud Launches Agent Compute Engine: A MicroVM per AI Agent"
-    },
-    {
-      "id": "u_8ead56ca",
-      "sentAt": "2026-10-23T03:55:57.342Z",
-      "title": "Zoom’s next act: From video company to AI data platform"
     }
   ]
 }
