@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-29T09:15:29.396Z",
+  "updatedAt": "2026-12-29T23:14:57.806Z",
   "entries": [
+    {
+      "id": "u_cc83769f",
+      "sentAt": "2026-12-29T23:14:57.806Z",
+      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg"
+    },
+    {
+      "id": "u_a7a7a807",
+      "sentAt": "2026-12-29T23:14:57.806Z",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach"
+    },
+    {
+      "id": "u_74bcbded",
+      "sentAt": "2026-12-29T23:14:57.806Z",
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops"
+    },
+    {
+      "id": "u_ec1fcf6",
+      "sentAt": "2026-12-29T23:14:57.806Z",
+      "title": "Agents are users too: What AI agents love and hate about my library"
+    },
+    {
+      "id": "u_fae66e98",
+      "sentAt": "2026-12-29T23:14:57.806Z",
+      "title": "Cyberattacks Keep Disrupting The Largest Institutions. Now Google Says Gemini AI Model Code Was Targeted. - International Business Times"
+    },
     {
       "id": "u_d319acf1",
       "sentAt": "2026-12-29T09:15:29.396Z",
@@ -4975,31 +5000,6 @@
       "id": "u_e67dd325",
       "sentAt": "2026-10-23T14:44:24.804Z",
       "title": "v4.69.0"
-    },
-    {
-      "id": "u_b10b3f92",
-      "sentAt": "2026-10-23T14:44:24.804Z",
-      "title": "Probability of backdoors in popular harnesses and LLM inference engines"
-    },
-    {
-      "id": "u_b87d63bb",
-      "sentAt": "2026-10-23T14:44:24.804Z",
-      "title": "b11838"
-    },
-    {
-      "id": "u_9c477de4",
-      "sentAt": "2026-10-23T14:44:24.804Z",
-      "title": "1Password launches secure sign-in platform for artificial intelligence agents - SC Media"
-    },
-    {
-      "id": "u_6eae6a34",
-      "sentAt": "2026-10-23T14:44:24.804Z",
-      "title": "What 40 Years Of Design Automation Can Teach Us About AI Agents"
-    },
-    {
-      "id": "u_d2163885",
-      "sentAt": "2026-10-23T09:12:13.806Z",
-      "title": "Coding Agent Index v2.0: Claude Opus 5.5 Leads at 61.7"
     }
   ]
 }
