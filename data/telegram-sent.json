@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-29T23:14:57.806Z",
+  "updatedAt": "2026-12-30T05:31:34.886Z",
   "entries": [
+    {
+      "id": "u_17a7e35f",
+      "sentAt": "2026-12-30T05:31:34.886Z",
+      "title": "Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation"
+    },
+    {
+      "id": "u_c55b4bd5",
+      "sentAt": "2026-12-30T05:31:34.886Z",
+      "title": "Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis"
+    },
+    {
+      "id": "u_2c45fa78",
+      "sentAt": "2026-12-30T05:31:34.886Z",
+      "title": "Feedback Bench: Ranking Products by What Their Users Say in Public"
+    },
+    {
+      "id": "u_7a9cdbb9",
+      "sentAt": "2026-12-30T05:31:34.886Z",
+      "title": "The Temporal Residual: Learning Where to Carry State Across Tokens"
+    },
+    {
+      "id": "u_2119c01",
+      "sentAt": "2026-12-30T05:31:34.886Z",
+      "title": "CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning"
+    },
     {
       "id": "u_cc83769f",
       "sentAt": "2026-12-29T23:14:57.806Z",
@@ -4975,31 +5000,6 @@
       "id": "u_8e149f33",
       "sentAt": "2026-10-23T19:51:20.098Z",
       "title": "Introducing Kimi K3.1 Pro"
-    },
-    {
-      "id": "u_b921adc3",
-      "sentAt": "2026-10-23T19:51:20.098Z",
-      "title": "Chinese AI model Kimi K3.1 Pro is closing in on Anthropic's Claude Opus 5.5"
-    },
-    {
-      "id": "u_18b34e16",
-      "sentAt": "2026-10-23T19:51:20.098Z",
-      "title": "Chinese AI model Kimi K3.1 Pro is closing in on Anthropic's Claude Opus 5.5"
-    },
-    {
-      "id": "u_b7d45ba5",
-      "sentAt": "2026-10-23T19:51:20.098Z",
-      "title": "Generative Bionics to launch Physical AI Data Factory in Italy"
-    },
-    {
-      "id": "u_4b1083ac",
-      "sentAt": "2026-10-23T19:51:20.098Z",
-      "title": "Bringing foundational models to the front lines of TB screening"
-    },
-    {
-      "id": "u_e67dd325",
-      "sentAt": "2026-10-23T14:44:24.804Z",
-      "title": "v4.69.0"
     }
   ]
 }
