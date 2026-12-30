@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-30T13:51:28.679Z",
+  "updatedAt": "2026-12-30T20:36:13.884Z",
   "entries": [
+    {
+      "id": "u_83b1d87",
+      "sentAt": "2026-12-30T20:36:13.884Z",
+      "title": "Why I'd Bet on Email over MCP for AI Agents"
+    },
+    {
+      "id": "u_b108baa9",
+      "sentAt": "2026-12-30T20:36:13.884Z",
+      "title": "FrostWire: BitTorrent Client for AI Agents"
+    },
+    {
+      "id": "u_39875a7e",
+      "sentAt": "2026-12-30T20:36:13.884Z",
+      "title": "Maybe that AI wedding that scared everyone wasn't such a bad thing?"
+    },
+    {
+      "id": "u_ac25c3b1",
+      "sentAt": "2026-12-30T20:36:13.884Z",
+      "title": "Scammers have AI agents. So should you"
+    },
+    {
+      "id": "u_90130de4",
+      "sentAt": "2026-12-30T20:36:13.884Z",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok"
+    },
     {
       "id": "u_72a388db",
       "sentAt": "2026-12-30T13:51:28.679Z",
@@ -4975,31 +5000,6 @@
       "id": "u_fe93c777",
       "sentAt": "2026-10-24T03:50:20.308Z",
       "title": "Avalon-M1: AI Agents Trained to Work as a Company"
-    },
-    {
-      "id": "u_a1a90fc8",
-      "sentAt": "2026-10-24T03:50:20.308Z",
-      "title": "Brotli CVE-2026-111497: What OpenAI Found, What to Patch"
-    },
-    {
-      "id": "u_fd78fd73",
-      "sentAt": "2026-10-24T03:50:20.308Z",
-      "title": "Block Dessa: The Speech Model Trained Without Text"
-    },
-    {
-      "id": "u_94e26f17",
-      "sentAt": "2026-10-24T03:50:20.308Z",
-      "title": "b11848"
-    },
-    {
-      "id": "u_15c9ff1c",
-      "sentAt": "2026-10-24T03:50:20.308Z",
-      "title": "Moonshot AI launches new flagship Kim K3.1 Pro model with 3T parameters"
-    },
-    {
-      "id": "u_9e615225",
-      "sentAt": "2026-10-23T22:57:33.956Z",
-      "title": "Quick Study"
     }
   ]
 }
