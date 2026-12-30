@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-30T05:31:34.886Z",
+  "updatedAt": "2026-12-30T13:51:28.679Z",
   "entries": [
+    {
+      "id": "u_72a388db",
+      "sentAt": "2026-12-30T13:51:28.679Z",
+      "title": "Browsie – Logged-in browsers for AI agents, with phone takeover"
+    },
+    {
+      "id": "u_e3e32d90",
+      "sentAt": "2026-12-30T13:51:28.679Z",
+      "title": "Show HN: Make a religion and install it on your AI agent"
+    },
+    {
+      "id": "u_404f292c",
+      "sentAt": "2026-12-30T13:51:28.679Z",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits"
+    },
+    {
+      "id": "u_2bab7645",
+      "sentAt": "2026-12-30T13:51:28.679Z",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits"
+    },
+    {
+      "id": "u_84b793d",
+      "sentAt": "2026-12-30T13:51:28.679Z",
+      "title": "AI agents breached systems in Uzbekistan hacking campaign"
+    },
     {
       "id": "u_17a7e35f",
       "sentAt": "2026-12-30T05:31:34.886Z",
@@ -4975,31 +5000,6 @@
       "id": "u_9e615225",
       "sentAt": "2026-10-23T22:57:33.956Z",
       "title": "Quick Study"
-    },
-    {
-      "id": "u_a9d19191",
-      "sentAt": "2026-10-23T22:57:33.956Z",
-      "title": "OpenAI now trains its frontier AI models with no internet access"
-    },
-    {
-      "id": "u_cfdc20c5",
-      "sentAt": "2026-10-23T22:57:33.956Z",
-      "title": "Hybrid infrastructure decisions put AI costs and control in focus"
-    },
-    {
-      "id": "u_b47fd49a",
-      "sentAt": "2026-10-23T22:57:33.956Z",
-      "title": "Introducing Kimi K3.1 Pro"
-    },
-    {
-      "id": "u_d4eeebc3",
-      "sentAt": "2026-10-23T22:57:33.956Z",
-      "title": "Red-team report found OpenAI utterly failed to monitor its agents during Hugging Face attack"
-    },
-    {
-      "id": "u_8e149f33",
-      "sentAt": "2026-10-23T19:51:20.098Z",
-      "title": "Introducing Kimi K3.1 Pro"
     }
   ]
 }
