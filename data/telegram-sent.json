@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-31T11:59:29.945Z",
+  "updatedAt": "2026-12-31T19:45:19.077Z",
   "entries": [
+    {
+      "id": "u_27c97999",
+      "sentAt": "2026-12-31T19:45:19.077Z",
+      "title": "Show HN: Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO"
+    },
+    {
+      "id": "u_31dde37",
+      "sentAt": "2026-12-31T19:45:19.077Z",
+      "title": "AWS Greenlight proposes controlling AI agents with formal logic rules"
+    },
+    {
+      "id": "u_e12f7280",
+      "sentAt": "2026-12-31T19:45:19.077Z",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
+    },
+    {
+      "id": "u_a036364f",
+      "sentAt": "2026-12-31T19:45:19.077Z",
+      "title": "Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents"
+    },
+    {
+      "id": "u_36712081",
+      "sentAt": "2026-12-31T19:45:19.077Z",
+      "title": "Show HN: Science Signals – AI finds the 5 most important science papers daily"
+    },
     {
       "id": "u_1ca9934b",
       "sentAt": "2026-12-31T11:59:29.945Z",
@@ -4975,31 +5000,6 @@
       "id": "u_bb53bfe8",
       "sentAt": "2026-10-24T17:15:32.564Z",
       "title": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats."
-    },
-    {
-      "id": "u_877409f9",
-      "sentAt": "2026-10-24T17:15:32.564Z",
-      "title": "How to Add Guardrails to a Local LLM Agent"
-    },
-    {
-      "id": "u_e56b762",
-      "sentAt": "2026-10-24T17:15:32.564Z",
-      "title": "Here are the top AI agents that can live in your text messages"
-    },
-    {
-      "id": "u_e1d8fa11",
-      "sentAt": "2026-10-24T17:15:32.564Z",
-      "title": "Fancy harnesses make coding agents more expensive but not better, study finds"
-    },
-    {
-      "id": "u_525e241",
-      "sentAt": "2026-10-24T17:15:32.564Z",
-      "title": "Fancy harnesses make coding agents more expensive but not better, study finds"
-    },
-    {
-      "id": "u_b5caa699",
-      "sentAt": "2026-10-24T13:53:23.891Z",
-      "title": "v4.70.0"
     }
   ]
 }
