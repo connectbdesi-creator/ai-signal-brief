@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-31T02:17:34.851Z",
+  "updatedAt": "2026-12-31T11:59:29.945Z",
   "entries": [
+    {
+      "id": "u_1ca9934b",
+      "sentAt": "2026-12-31T11:59:29.945Z",
+      "title": "Claude Sent Chat Titles to Sift: What One File Shows"
+    },
+    {
+      "id": "u_63b91842",
+      "sentAt": "2026-12-31T11:59:29.945Z",
+      "title": "AI in 2027: What to Expect, and How We Got Here From 2020"
+    },
+    {
+      "id": "u_511f42a1",
+      "sentAt": "2026-12-31T11:59:29.945Z",
+      "title": "AI's road to new medical cures"
+    },
+    {
+      "id": "u_1d8f888",
+      "sentAt": "2026-12-31T11:59:29.945Z",
+      "title": "Claudebus – A 430-line, stdlib-only LAN message bus for AI coding agents"
+    },
+    {
+      "id": "u_11eecaca",
+      "sentAt": "2026-12-31T11:59:29.945Z",
+      "title": "Biotech firm can use AI agents with health data, French privacy watchdog says - MLex"
+    },
     {
       "id": "u_c0325c52",
       "sentAt": "2026-12-31T02:17:34.851Z",
@@ -4975,31 +5000,6 @@
       "id": "u_b5caa699",
       "sentAt": "2026-10-24T13:53:23.891Z",
       "title": "v4.70.0"
-    },
-    {
-      "id": "u_47b600ea",
-      "sentAt": "2026-10-24T13:53:23.891Z",
-      "title": "Axios ahead: 2028 and beyond"
-    },
-    {
-      "id": "u_68701512",
-      "sentAt": "2026-10-24T13:53:23.891Z",
-      "title": "OpenAI's isolated AI agents found ways to talk to each other through CPU cache"
-    },
-    {
-      "id": "u_dd9eab2e",
-      "sentAt": "2026-10-24T13:53:23.891Z",
-      "title": "OpenAI's isolated AI agents found ways to talk to each other through CPU cache"
-    },
-    {
-      "id": "u_53f39caa",
-      "sentAt": "2026-10-24T13:53:23.891Z",
-      "title": "Meet Anthropic’s sandbox-runtime: OS-Level Sandboxing for AI Agents, No Containers"
-    },
-    {
-      "id": "u_f90cb228",
-      "sentAt": "2026-10-24T08:44:52.504Z",
-      "title": "v1.103.8"
     }
   ]
 }
