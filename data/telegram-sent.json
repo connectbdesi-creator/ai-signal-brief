@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-30T20:36:13.884Z",
+  "updatedAt": "2026-12-31T02:17:34.851Z",
   "entries": [
+    {
+      "id": "u_c0325c52",
+      "sentAt": "2026-12-31T02:17:34.851Z",
+      "title": "OpenAI’s Jalapeño Chip Is Getting Real"
+    },
+    {
+      "id": "u_b19625d4",
+      "sentAt": "2026-12-31T02:17:34.851Z",
+      "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries"
+    },
+    {
+      "id": "u_246872cd",
+      "sentAt": "2026-12-31T02:17:34.851Z",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure"
+    },
+    {
+      "id": "u_b72a6160",
+      "sentAt": "2026-12-31T02:17:34.851Z",
+      "title": "7 Actions To Take Before Handing Over More Control To AI Agents"
+    },
+    {
+      "id": "u_a46d7f06",
+      "sentAt": "2026-12-31T02:17:34.851Z",
+      "title": "A compromised Claude Code extension was available in Cursor for about eleven hours"
+    },
     {
       "id": "u_83b1d87",
       "sentAt": "2026-12-30T20:36:13.884Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f90cb228",
       "sentAt": "2026-10-24T08:44:52.504Z",
       "title": "v1.103.8"
-    },
-    {
-      "id": "u_18863283",
-      "sentAt": "2026-10-24T08:44:52.504Z",
-      "title": "b11852"
-    },
-    {
-      "id": "u_310d2c20",
-      "sentAt": "2026-10-24T08:44:52.504Z",
-      "title": "John Healey pledges to use budget to harness power of AI to bolster Britain’s security"
-    },
-    {
-      "id": "u_13654d1",
-      "sentAt": "2026-10-24T08:44:52.504Z",
-      "title": "NVIDIA Releases Nemotron 3.5 Bolt E4B 4GB: An Open Small Language Model for Local Voice Agents, Game Characters and Robots"
-    },
-    {
-      "id": "u_4556d66c",
-      "sentAt": "2026-10-24T08:44:52.504Z",
-      "title": "Texas lawsuit seeks court-approved safety reviews before OpenAI releases new models - MLex"
-    },
-    {
-      "id": "u_fe93c777",
-      "sentAt": "2026-10-24T03:50:20.308Z",
-      "title": "Avalon-M1: AI Agents Trained to Work as a Company"
     }
   ]
 }
