@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-31T19:45:19.077Z",
+  "updatedAt": "2027-01-01T01:16:03.203Z",
   "entries": [
+    {
+      "id": "u_7e09f418",
+      "sentAt": "2027-01-01T01:16:03.203Z",
+      "title": "Mistral AI Discloses Vibe Cloud Sandbox Breach Affecting November 2026 Sessions"
+    },
+    {
+      "id": "u_21e7cfcf",
+      "sentAt": "2027-01-01T01:16:03.203Z",
+      "title": "Claude Sonnet 5.6 Guide: Pricing, Benchmarks vs. Opus 5.6, and 3D Builds Explained"
+    },
+    {
+      "id": "u_c38292d3",
+      "sentAt": "2027-01-01T01:16:03.203Z",
+      "title": "River AI releases cutting-edge River-1-Base model developed in 60 days"
+    },
+    {
+      "id": "u_ba46c634",
+      "sentAt": "2027-01-01T01:16:03.203Z",
+      "title": "OpenAI, Tesla Run Out of Time on Year-End Deadlines"
+    },
+    {
+      "id": "u_aa3e12ff",
+      "sentAt": "2027-01-01T01:16:03.203Z",
+      "title": "unkernel"
+    },
     {
       "id": "u_27c97999",
       "sentAt": "2026-12-31T19:45:19.077Z",
@@ -4975,31 +5000,6 @@
       "id": "u_7e22e087",
       "sentAt": "2026-10-24T20:26:55.456Z",
       "title": "b11867"
-    },
-    {
-      "id": "u_9aa622ac",
-      "sentAt": "2026-10-24T20:26:55.456Z",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it"
-    },
-    {
-      "id": "u_66491af",
-      "sentAt": "2026-10-24T20:26:55.456Z",
-      "title": "b11860"
-    },
-    {
-      "id": "u_410b1b7a",
-      "sentAt": "2026-10-24T20:26:55.456Z",
-      "title": "OpenAI Built a Giant Fake Internet for Its Agents to Use and Abuse Safely - Gizmodo"
-    },
-    {
-      "id": "u_14e824e9",
-      "sentAt": "2026-10-24T20:26:55.456Z",
-      "title": "Washington's message to AI execs: please shut up"
-    },
-    {
-      "id": "u_bb53bfe8",
-      "sentAt": "2026-10-24T17:15:32.564Z",
-      "title": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats."
     }
   ]
 }
