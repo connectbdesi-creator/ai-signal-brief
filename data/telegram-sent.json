@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2027-01-01T01:16:03.203Z",
+  "updatedAt": "2027-01-01T09:27:48.007Z",
   "entries": [
+    {
+      "id": "u_f3f226c2",
+      "sentAt": "2027-01-01T09:27:48.007Z",
+      "title": "The fourth employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'"
+    },
+    {
+      "id": "u_bdc87861",
+      "sentAt": "2027-01-01T09:27:48.007Z",
+      "title": "Congress Tries To Tighten Control Over AI Open-Source Models Via TRACE Act And Ignites Intense Fury"
+    },
+    {
+      "id": "u_8fca6ff3",
+      "sentAt": "2027-01-01T09:27:48.007Z",
+      "title": "Ostaurus – AI intake, 50/50 checkout, and client OS for custom automations"
+    },
+    {
+      "id": "u_fe88a415",
+      "sentAt": "2027-01-01T09:27:48.007Z",
+      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)"
+    },
+    {
+      "id": "u_8f1d1b1c",
+      "sentAt": "2027-01-01T09:27:48.007Z",
+      "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)"
+    },
     {
       "id": "u_7e09f418",
       "sentAt": "2027-01-01T01:16:03.203Z",
@@ -4975,31 +5000,6 @@
       "id": "u_5d695021",
       "sentAt": "2026-10-25T13:02:30.616Z",
       "title": "Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra"
-    },
-    {
-      "id": "u_ef662e8a",
-      "sentAt": "2026-10-25T13:02:30.616Z",
-      "title": "Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra"
-    },
-    {
-      "id": "u_180e9690",
-      "sentAt": "2026-10-25T07:23:34.382Z",
-      "title": "OpenMobile-2 proves open-source smartphone agents can rival proprietary models"
-    },
-    {
-      "id": "u_a0df625f",
-      "sentAt": "2026-10-25T07:23:34.382Z",
-      "title": "memt-1.0 architecture breakdown gated deltanet-2, mixture-of-storage, and 66x smaller storage footprint for agent memory [D]"
-    },
-    {
-      "id": "u_174c18d8",
-      "sentAt": "2026-10-25T07:23:34.382Z",
-      "title": "Cognition Open-Sources an Agent Plugin that Helps Secure Systems against Recent Cybersecurity Threats"
-    },
-    {
-      "id": "u_7e22e087",
-      "sentAt": "2026-10-24T20:26:55.456Z",
-      "title": "b11867"
     }
   ]
 }
