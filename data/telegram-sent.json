@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2027-01-01T17:58:53.647Z",
+  "updatedAt": "2027-01-01T23:28:18.373Z",
   "entries": [
+    {
+      "id": "u_de171f82",
+      "sentAt": "2027-01-01T23:28:18.373Z",
+      "title": "Rig: Harness: Rust library for writing AI agents, and a coding agent on top"
+    },
+    {
+      "id": "u_a6e01692",
+      "sentAt": "2027-01-01T23:28:18.373Z",
+      "title": "OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent"
+    },
+    {
+      "id": "u_4dc9c547",
+      "sentAt": "2027-01-01T23:28:18.373Z",
+      "title": "How Many Scientific Discoveries Are Our AI Agents Missing?"
+    },
+    {
+      "id": "u_776b202d",
+      "sentAt": "2027-01-01T23:28:18.373Z",
+      "title": "OKR MCP Server – Connect AI Agents to Your OKRs"
+    },
+    {
+      "id": "u_6e979a86",
+      "sentAt": "2027-01-01T23:28:18.373Z",
+      "title": "Is Your Customer Service Team Ready To Talk To My AI Agent?"
+    },
     {
       "id": "u_2ac5e94",
       "sentAt": "2027-01-01T17:58:53.647Z",
@@ -4975,31 +5000,6 @@
       "id": "u_f6760f35",
       "sentAt": "2026-10-25T20:33:44.280Z",
       "title": "Nanbeige releases Nanbeige4.3-33B, an Apache 2.0 teacher model for smaller agents [N]"
-    },
-    {
-      "id": "u_f68580ce",
-      "sentAt": "2026-10-25T20:33:44.280Z",
-      "title": "Chain-reaction chaos threatens to unleash new on the world"
-    },
-    {
-      "id": "u_949fc0eb",
-      "sentAt": "2026-10-25T17:29:35.411Z",
-      "title": "b11882"
-    },
-    {
-      "id": "u_bfaf7669",
-      "sentAt": "2026-10-25T17:29:35.411Z",
-      "title": "Hugging Face Releases Carbon-X, a 14B Open DNA Language Model that Brings DNA and Natural Language Together for the First Time"
-    },
-    {
-      "id": "u_745e6f13",
-      "sentAt": "2026-10-25T17:29:35.411Z",
-      "title": "b11878"
-    },
-    {
-      "id": "u_81c901be",
-      "sentAt": "2026-10-25T17:29:35.411Z",
-      "title": "Claude Code on the Subscriptions You Already Pay For"
     }
   ]
 }
