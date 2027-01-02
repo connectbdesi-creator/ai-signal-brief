@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2027-01-01T23:28:18.373Z",
+  "updatedAt": "2027-01-02T05:22:42.992Z",
   "entries": [
+    {
+      "id": "u_d8d1e3fb",
+      "sentAt": "2027-01-02T05:22:42.992Z",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning"
+    },
+    {
+      "id": "u_549820f0",
+      "sentAt": "2027-01-02T05:22:42.992Z",
+      "title": "Self-Guard: Defending Large Reasoning Models via enhanced self-reflection"
+    },
+    {
+      "id": "u_5cf12afc",
+      "sentAt": "2027-01-02T05:22:42.992Z",
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control"
+    },
+    {
+      "id": "u_6effa8dc",
+      "sentAt": "2027-01-02T05:22:42.992Z",
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments"
+    },
+    {
+      "id": "u_b972378d",
+      "sentAt": "2027-01-02T05:22:42.992Z",
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems"
+    },
     {
       "id": "u_de171f82",
       "sentAt": "2027-01-01T23:28:18.373Z",
@@ -4975,31 +5000,6 @@
       "id": "u_b0220d2c",
       "sentAt": "2026-10-25T23:56:43.966Z",
       "title": "RTX PRO 4000 Blackwell SFF: +67% generation on Qwen3.8 27B, different scaling on Qwen3.6 35B A3B"
-    },
-    {
-      "id": "u_e4c2d812",
-      "sentAt": "2026-10-25T23:56:43.966Z",
-      "title": "Nanbeige Releases Nanbeige4.3-33B, a 33B Open Agentic Coding Model"
-    },
-    {
-      "id": "u_113fe60b",
-      "sentAt": "2026-10-25T20:33:44.280Z",
-      "title": "b11886"
-    },
-    {
-      "id": "u_5dcae62f",
-      "sentAt": "2026-10-25T20:33:44.280Z",
-      "title": "The five components of building a \"company harness\""
-    },
-    {
-      "id": "u_4ae84f4f",
-      "sentAt": "2026-10-25T20:33:44.280Z",
-      "title": "b11884"
-    },
-    {
-      "id": "u_f6760f35",
-      "sentAt": "2026-10-25T20:33:44.280Z",
-      "title": "Nanbeige releases Nanbeige4.3-33B, an Apache 2.0 teacher model for smaller agents [N]"
     }
   ]
 }
